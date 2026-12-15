@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phi Long - Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="../image/falvicon.ico">
+    <meta name="description" content="Portfolio của Phi Long - Sinh viên Công nghệ Thông tin">
+    <meta name="author" content="Phi Long">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/achievement.css">
+    <link rel="stylesheet" href="../css/education.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/modal.css">
+
+    <link rel="stylesheet" href="../css/responsive/992.css">
+    <link rel="stylesheet" href="../css/responsive/768.css">
+    <link rel="stylesheet" href="../css/responsive/480.css">
+    <link rel="stylesheet" href="../css/responsive/360.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <a href="#home" class="logo">Phi Long</a>
+        <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav id="navbar">
+            <a href="#home" class="nav-link active"><b>Trang chủ</b></a>
+            <a href="#services" class="nav-link"><b>Dịch vụ</b></a>
+            <a href="#education" class="nav-link"><b>Học vấn</b></a>
+            <a href="#achievement" class="nav-link"><b>Thành tựu</b></a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section home">
+            <div class="container">
+                <div class="home-content">
+                    <div class="home-img">
+                        <img src="../image/PhiLong.jpg" alt="Ảnh Phi Long">
+                    </div>
+                    <div class="home-text">
+                        <h1>Profile <span>Phi Long</span></h1>
+                        <h3 class="typing-text">Tôi là <span></span></h3>
+                        <p>
+                            Là sinh viên năm 3 ngành <i>Công Nghệ Thông Tin</i> tại
+                            <span class="highlight" style="font-family: Arial, Helvetica, sans-serif;">HUIT - Đại học
+                                Công Thương TP.HCM</span>,
+                            mình đang từng bước trau dồi kỹ năng lập trình và phát triển phần mềm.
+                            Mình luôn sẵn sàng học hỏi, thử sức với các công nghệ mới và đón nhận mọi thử thách.
+                        </p>
+                        <div class="contact-info">
+                            <p><i class="fas fa-envelope"></i> hoanglong150906@gmail.com</p>
+                            <p><i class="fas fa-phone"></i> 0357 534 303</p>
+                        </div>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/philong.hoangxuan.54" target="_blank"
+                                aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://github.com/YuluWusu" target="_blank" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.tiktok.com/@bimecham" target="_blank" aria-label="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                            <a href="https://www.instagram.com/k.amasea" target="_blank" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                        <div class="action-buttons" style="display: flex; gap: 15px; margin-top: 20px; flex-wrap: wrap;">
+                            <button class="btn btn-contact-modal">Liên hệ tôi</button>
+                            <button class="btn btn-view-cv" style="background: transparent; border: 2px solid #00f2fe; color: #00f2fe;">Xem CV</button>
+                            <a href="../CV.pdf" download="PhiLong_CV.pdf" class="btn btn-download-cv" style="background: transparent; border: 2px solid #00f2fe; color: #00f2fe;"><i class="fas fa-download"></i> Tải CV</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-services services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Dịch vụ của tôi</h2>
+                    <div class="section-subtitle">
+                        <p>Chuyên cung cấp các giải pháp công nghệ và phát triển phần mềm chất lượng cao.</p>
+                    </div>
+                </div>
+                <div class="services-content">
+                    <!-- 2. Gia sư tiếng Anh - TRẠNG THÁI XANH -->
+                    <div class="service-row service-active">
+                        <div class="service-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Gia Sư Tiếng Anh</h3>
+                            <p>Hỗ trợ học tiếng Anh từ cơ bản, tập trung giao tiếp, ngữ pháp và cải thiện điểm số học
+                                tập.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Giao tiếp cơ bản</span>
+                                <span class="feature-tag">Ngữ pháp</span>
+                                <span class="feature-tag">Phát âm</span>
+                                <span class="feature-tag">TOEIC 850+</span>
+                            </div>
+                        </div>
+                        <div class="service-meta">
+                            <div class="service-price">80k/giờ</div>
+                            <div class="service-status status-active">
+                                <i class="fas fa-user-check"></i> Còn slot
+                            </div>
+                            <div class="service-actions">
+                                <button class="btn-register btn-register-modal" data-service="Gia Sư Tiếng Anh">Đăng ký học</button>
+                                <button class="btn-contact btn-register-modal" data-service="Gia Sư Tiếng Anh (Học thử)">Học thử miễn phí</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Gia sư CNTT - TRẠNG THÁI XANH -->
+                    <div class="service-row service-active">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Gia Sư CNTT & Cải Thiện GPA</h3>
+                            <p>Hỗ trợ môn chuyên ngành CNTT, cải thiện điểm số và kỹ năng lập trình.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">C/C++</span>
+                                <span class="feature-tag">Giải thuật</span>
+                                <span class="feature-tag">Lập trình</span>
+                                <span class="feature-tag">GPA 3.8+</span>
+                            </div>
+                        </div>
+                        <div class="service-meta">
+                            <div class="service-price">80-150k/buổi</div>
+                            <div class="service-status status-active">
+                                <i class="fas fa-heartbeat"></i> Active
+                            </div>
+                            <div class="service-actions">
+                                <button class="btn-register btn-register-modal" data-service="Gia Sư CNTT">Đăng ký ngay</button>
+                                <button class="btn-contact btn-contact-modal">Liên hệ tư vấn</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. PT Calisthenics - TRẠNG THÁI XANH -->
+                    <div class="service-row service-active">
+                        <div class="service-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>PT Calisthenics & Thể Thao</h3>
+                            <p>Hướng dẫn tập calisthenics, thể dục dụng cụ, xây dựng lộ trình tập luyện cá nhân.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">PT</span>
+                                <span class="feature-tag">Thể dục</span>
+                                <span class="feature-tag">Dinh dưỡng</span>
+                                <span class="feature-tag">Motivation</span>
+                            </div>
+                        </div>
+                        <div class="service-meta">
+                            <div class="service-price">100k/buổi</div>
+                            <div class="service-status status-active">
+                                <i class="fas fa-heartbeat"></i> Active
+                            </div>
+                            <div class="service-actions">
+                                <button class="btn-register btn-register-modal" data-service="PT Calisthenics">Đăng ký tập</button>
+                                <button class="btn-contact btn-contact-modal">Tư vấn lộ trình</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 4. Editor Video/Banner - TRẠNG THÁI VÀNG (Liên hệ báo giá) -->
+                    <div class="service-row service-contact">
+                        <div class="service-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Editor Video & Thiết Kế Banner</h3>
+                            <p>Chỉnh sửa video, thiết kế banner, poster, content hình ảnh cho MXH và YouTube.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">TikTok/YouTube</span>
+                                <span class="feature-tag">Banner QC</span>
+                                <span class="feature-tag">Photoshop</span>
+                                <span class="feature-tag">Capcut</span>
+                            </div>
+                        </div>
+                        <div class="service-meta">
+                            <div class="service-price price-contact">Liên hệ báo giá</div>
+                            <div class="service-actions">
+                                <button class="btn-contact btn-contact-yellow-alt btn-contact-modal">Liên hệ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 1. Sửa máy tính -->
+                    <div class="service-row service-contact">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-medical"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Sửa Chữa Máy Tính & Laptop</h3>
+                            <p>Chẩn đoán và khắc phục phần cứng, phần mềm, cài đặt hệ điều hành, tối ưu hiệu suất.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Vệ sinh phần cứng</span>
+                                <span class="feature-tag">Cài Win/driver</span>
+                                <span class="feature-tag">Diệt virus</span>
+                                <span class="feature-tag">Nâng cấp</span>
+                            </div>
+                        </div>
+                        <div class="service-meta">
+                            <div class="service-price price-contact">Liên hệ báo giá</div>
+                            <div class="service-actions">
+                                <button class="btn-contact btn-contact-yellow-alt btn-contact-modal">Liên hệ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 6. Thiết kế Website - TRẠNG THÁI XÁM (Tạm dừng) -->
+                    <div class="service-row service-paused">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Thiết Kế Website</h3>
+                            <p>Thiết kế portfolio, landing page responsive với giao diện hiện đại, tối ưu UX/UI.</p>
+                            <div class="service-features">
+                                <span class="feature-tag-paused">Portfolio/CV</span>
+                                <span class="feature-tag-paused">Landing Page</span>
+                                <span class="feature-tag-paused">Responsive</span>
+                                <span class="feature-tag-paused">SEO cơ bản</span>
+                            </div>
+                        </div>
+                        <div class="service-meta">
+                            <div class="service-price price-paused">1,5 triệu - 3 triệu</div>
+                            <div class="service-status status-paused">
+                                <i class="fas fa-pause-circle"></i> <span style="color:tomato; opacity: 70%;">Tạm dừng
+                                    nhận</span>
+                            </div>
+                            <div class="service-actions">
+                                <button class="btn-register-paused btn-contact-modal">Nhận thông báo</button>
+                                <a href="#portfolio" class="btn-contact-paused">Xem mẫu thiết kế</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class=".section-education education">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Hồ sơ Cá nhân</h2>
+                    <div class="section-subtitle">
+                        <p>Thông tin học vấn và hồ sơ chuyên môn</p>
+                    </div>
+                </div>
+
+                <div class="cv-container">
+                    <!-- Header với tên và tiêu đề -->
+
+                    <div class="cv-content">
+                        <!-- Cột trái: Thông tin cá nhân -->
+                        <div class="cv-left">
+                            <!-- Ảnh chân dung -->
+                            <div class="profile-image">
+                                <img src="../image/PhiLong2.jpg" alt="Hoàng Xuân Phi Long">
+                            </div>
+
+                            <!-- Thông tin liên hệ -->
+                            <div class="contact-section">
+                                <h3>Liên hệ</h3>
+                                <div class="contact-item">
+                                    <i class="fas fa-phone"></i>
+                                    <span>0357534303</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>hoanglong150906@gmail.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Tân Phú, TP.Hồ Chí Minh</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fab fa-github"></i>
+                                    <span>github.com/YuluWusu</span>
+                                </div>
+                            </div>
+
+                            <!-- Kỹ năng ngoại ngữ -->
+                            <div class="language-section">
+                                <h3>Ngoại ngữ</h3>
+                                <div class="language-item">
+                                    <span>Tiếng Việt</span>
+                                    <div class="language-level native">Thành thạo</div>
+                                </div>
+                                <div class="language-item">
+                                    <span>Tiếng Anh</span>
+                                    <div class="language-level advanced">TOEIC 850+</div>
+                                </div>
+                                <div class="language-item">
+                                    <span>Tiếng Hàn</span>
+                                    <div class="language-level basic">Cơ bản</div>
+                                </div>
+                                <div class="language-item">
+                                    <span>Tiếng Nhật</span>
+                                    <div class="language-level basic">Cơ bản</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cột phải: Thông tin chi tiết -->
+                        <div class="cv-right">
+                            <!-- Thông tin cá nhân -->
+                            <div class="info-section">
+                                <h3>Thông tin Cá nhân</h3>
+                                <div class="info-grid">
+                                    <!-- Trong phần .info-section, thêm vào .info-grid -->
+                                    <div class="info-item">
+                                        <div class="info-label">Họ và tên</div>
+                                        <div class="info-value">Hoàng Xuân Phi Long</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Giới tính</div>
+                                        <div class="info-value">Nam</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Chuyên ngành</div>
+                                        <div class="info-value">Công Nghệ Thông Tin</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Ngày sinh</div>
+                                        <div class="info-value">15/09/2006</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Quê quán</div>
+                                        <div class="info-value">Quảng Trị</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Cư trú</div>
+                                        <div class="info-value">Phường Tây Thạnh, Quận Tân Phú, Thành Phố Hồ Chí Minh
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Học vấn -->
+                            <div class="education-section">
+                                <h3>Học vấn</h3>
+                                <div class="education-item">
+                                    <div class="edu-header">
+                                        <h4>Trường Đại học Công Thương TP.HCM (HUIT)</h4>
+                                        <span class="edu-period">2024 - Hiện tại</span>
+                                    </div>
+                                    <p class="edu-degree">Kỹ sư Công Nghệ Thông Tin</p>
+                                    <div class="edu-gpa">
+                                        <span class="gpa-label">Điểm trung bình tích lũy:</span>
+                                        <span class="gpa-value">3.76/4.0 (Xuất sắc)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Các môn điểm cao -->
+                            <div class="courses-section">
+                                <h3>Môn chuyên ngành</h3>
+                                <div class="courses-grid">
+                                    <div class="course-item">
+                                        <div class="course-name">Thiết kế web</div>
+                                        <div class="course-score">10/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Nhập môn lập trình</div>
+                                        <div class="course-score">9.2/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Thực Hành Nhập môn lập trình</div>
+                                        <div class="course-score">9.3/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Cơ sở dữ liệu</div>
+                                        <div class="course-score">9.2/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Thực Hành Cơ sở dữ liệu</div>
+                                        <div class="course-score">10/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Cấu trúc dữ liệu & Giải thuật</div>
+                                        <div class="course-score">9.5/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Thực Hành Cấu trúc dữ liệu & Giải thuật</div>
+                                        <div class="course-score">10/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Lập trình hướng đối tượng</div>
+                                        <div class="course-score">9.8/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Thực Hành Lập trình hướng đối tượng</div>
+                                        <div class="course-score">9.8/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Mạng máy tính</div>
+                                        <div class="course-score">8.1/10</div>
+                                    </div>
+                                    <div class="course-item">
+                                        <div class="course-name">Kiến trúc máy tính</div>
+                                        <div class="course-score">7.9/10</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Học bổng -->
+                            <div class="scholarship-section">
+                                <h3>Học bổng & Danh hiệu</h3>
+                                <div class="scholarship-list">
+                                    <div class="scholarship-item">
+                                        <div class="scholar-icon">
+                                            <i class="fas fa-award"></i>
+                                        </div>
+                                        <div class="scholar-content">
+                                            <h4>Học bổng khuyến học loại Giỏi</h4>
+                                            <p>Học kỳ I - Năm học 2024-2025</p>
+                                        </div>
+                                    </div>
+                                    <div class="scholarship-item">
+                                        <div class="scholar-icon">
+                                            <i class="fas fa-award"></i>
+                                        </div>
+                                        <div class="scholar-content">
+                                            <h4>Học bổng khuyến học loại Giỏi</h4>
+                                            <p>Học kỳ II - Năm học 2024-2025</p>
+                                        </div>
+                                    </div>
+                                    <div class="scholarship-item">
+                                        <div class="scholar-icon">
+                                            <i class="fas fa-trophy"></i>
+                                        </div>
+                                        <div class="scholar-content">
+                                            <h4>Danh hiệu Sinh viên Giỏi</h4>
+                                            <p>Năm học 2024-2025</p>
+                                        </div>
+                                    </div>
+                                    <div class="scholarship-item">
+                                        <div class="scholar-icon">
+                                            <i class="fas fa-award"></i>
+                                        </div>
+                                        <div class="scholar-content">
+                                            <h4>Học bổng khuyến học loại Xuất Sắc</h4>
+                                            <p>Học kỳ I - Năm học 2025-2026</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Kỹ năng lập trình -->
+                            <div class="skills-section">
+                                <h3>Kỹ năng Lập trình</h3>
+                                <div class="skills-tags">
+                                    <span class="skill-tag">C/C++</span>
+                                    <span class="skill-tag">C#</span>
+                                    <span class="skill-tag">Python</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">HTML5/CSS3</span>
+                                    <span class="skill-tag">Git/GitHub</span>
+                                    <span class="skill-tag">MySQL</span>
+                                    <span class="skill-tag">.NET Framework</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+
+        <!-- achievement Section -->
+        <section id="achievement" class="section achievement">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Thành Tựu</h2>
+                    <p class="section-subtitle">
+                        Những hoạt động, thành tích và dự án đã đạt được trong quá trình học tập và nghiên cứu
+                    </p>
+                </div>
+
+                <div class="achievement-content">
+                    <div class="box">
+                        <img src="../image/Achiv1.jpg" alt="Nghiên cứu khoa học AI">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 4, 2025
+                            </div>
+                            <h3 class="title-name">Vào Chung Kết Nghiên Cứu Khoa Học</h3>
+                            <p class="title-desc">
+                                Đề tài: "Xây dựng hệ thống AI sử dụng mô hình YOLO và Faster R-CNN
+                                nhằm hỗ trợ nhận diện bệnh ung thư da". Phát triển giải pháp công nghệ
+                                hỗ trợ chẩn đoán y tế với độ chính xác cao.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">AI/ML</span>
+                                <span class="tag">Computer Vision</span>
+                                <span class="tag">YOLO</span>
+                                <span class="tag">Faster R-CNN</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="../image/Achiv2.jpg" alt="Dự án phát triển web">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 6, 2025
+                            </div>
+                            <h3 class="title-name">Đạt giải Khuyến Khích cuộc thi học thuật cấp khoa</h3>
+                            <p class="title-desc">
+                                Tham dự cuộc thi nghiên cứu học thuật, sử dụng đề tài Chẩn đoán bệnh tiểu đường dựa trên
+                                học máy (Machine Learning)
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">AI/ML</span>
+                                <span class="tag">CNN</span>
+                                <span class="tag">Classification</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="../image/Achiv3.jpg" alt="Thành tựu học thuật">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Năm nhất, 2025
+                            </div>
+                            <h3 class="title-name">Đạt Danh Hiệu Sinh Viên Xuất Sắc</h3>
+                            <p class="title-desc">
+                                Xuất sắc đạt điểm GPA 3.8/4.0, nằm trong top 5% sinh viên có thành tích
+                                học tập tốt nhất khoa. Tham gia tích cực các hoạt động nghiên cứu và
+                                câu lạc bộ chuyên môn.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">Học tập</span>
+                                <span class="tag">Leadership</span>
+                                <span class="tag">GPA 3.8</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="../image/Achiv4.jpg" alt="ICPC National">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 11, 2025
+                            </div>
+                            <h3 class="title-name">Đại Diện Trường Tham Gia ICPC National 2025</h3>
+                            <p class="title-desc">
+                                Thành viên đội tuyển đại diện Trường ĐH Công Thương TP.HCM tham gia
+                                kỳ thi lập trình ICPC National 2025. Lần đầu trải nghiệm thi đấu
+                                quy mô quốc gia với 600+ đội từ các trường đại học trên cả nước.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">ICPC</span>
+                                <span class="tag">Lập trình thi đấu</span>
+                                <span class="tag">Teamwork</span>
+                                <span class="tag">Thuật toán</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <img src="../image/Achiv5.jpg" alt="Olympic Tin Học Việt Nam"
+                            style="object-position: center 30%;">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 12, 2025
+                            </div>
+                            <h3 class="title-name">Đại Diện Trường Tham Gia Olympic Tin Học Việt Nam</h3>
+                            <p class="title-desc">
+                                Một trong 3 sinh viên được chọn đại diện Trường ĐH Công Thương TP.HCM
+                                tham dự Olympic Tin học Việt Nam lần thứ 34. Thử thách bản thân với
+                                các bài toán tin học cấp quốc gia.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">Olympic Tin Học</span>
+                                <span class="tag">Lập trình thi đấu</span>
+                                <span class="tag">Quốc Gia</span>
+                                <span class="tag">Thuật toán</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="../image/Achiv6.jpg" alt="Đạt giải thưởng HUIT's Got Talent"
+                            style="object-position: center 30%;">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 4, 2026
+                            </div>
+                            <h3 class="title-name">Đạt Giải Khuyến Khích & Tiết Mục Đặc Sắc Nhất - HUIT's Got Talent
+                            </h3>
+                            <p class="title-desc">
+                                Trình diễn Calisthenics (Thể thao nghệ thuật) kết hợp âm nhạc, vượt qua 3 vòng thi đầy
+                                thử thách (Vòng loại, Bán kết và Chung kết).
+                                Vinh dự nhận giải Tiết mục độc lạ và đặc sắc nhất cuộc thi, khẳng định sự kiên trì trong
+                                tập luyện và khả năng làm chủ sân khấu lớn.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">Calisthenics</span>
+                                <span class="tag">Sinh viên tài năng</span>
+                                <span class="tag">Finalist</span>
+                                <span class="tag">Performance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="../image/Achiv7.jpg" alt="Giải nhì nghiên cứu khoa học cấp khoa"
+                            style="object-position: center 30%;">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 4, 2026
+                            </div>
+                            <h3 class="title-name">Đạt Giải Nhì Cuộc Thi Nghiên Cứu Khoa Học Cấp Khoa</h3>
+                            <p class="title-desc">
+                                Phụ trách phát triển module Speech-to-Text (STT) cho hệ thống AI đàm thoại tiếng Việt
+                                thời gian thực.
+                                Ứng dụng các kiến trúc Wav2Vec 2.0 và Zipformer, tối ưu hóa bằng ONNX và Quantization
+                                giúp tăng tốc độ suy luận gấp 2 lần,
+                                đáp ứng hoàn hảo yêu cầu xử lý Local thời gian thực.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">AI/Deep Learning</span>
+                                <span class="tag">Speech-to-Text</span>
+                                <span class="tag">Model Optimization</span>
+                                <span class="tag">Python/PyTorch</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="../image/Achiv8.jpg" alt="Giải kk nghiên cứu khoa học cấp trường"
+                            style="object-position: center 30%;">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 5, 2026
+                            </div>
+                            <h3 class="title-name">Đạt Giải Khuyến Khích Cuộc Thi Nghiên Cứu Khoa Học Cấp Trường</h3>
+                            <p class="title-desc">
+                                Phát triển và nâng cấp đề tài nghiên cứu AI đạt giải cấp Khoa để tranh tài tại Hội nghị
+                                Sinh viên Nghiên cứu Khoa học cấp Trường. Đề tài xuất sắc vượt qua các vòng phản biện
+                                nghiêm ngặt nhờ tính thực tiễn cao và khả năng áp dụng tối ưu hóa mô hình trong môi
+                                trường hạn chế tài nguyên.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">AI/Deep Learning</span>
+                                <span class="tag">Speech-to-Text</span>
+                                <span class="tag">Model Optimization</span>
+                                <span class="tag">Python/PyTorch</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="../image/Achiv9.jpg" alt="Giải khuyến khích cuộc thi Giải thuật cấp khoa"
+                            style="object-position: center 30%;">
+                        <div class="box-content">
+                            <div class="achievement-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Tháng 6, 2026
+                            </div>
+                            <h3 class="title-name">Đạt Giải Khuyến Khích Cuộc Thi "Đấu trường giải thuật"</h3>
+                            <p class="title-desc">
+                                Xuất sắc vượt qua hàng trăm thí sinh tại vòng đấu lý thuyết để đạt điểm số dẫn đầu vòng
+                                bảng. Tiến vào vòng chung kết thực hành trên máy, áp dụng thành công các kỹ thuật lập
+                                trình và đạt được giải thưởng lập trình cấp khoa.
+                            </p>
+                            <div class="achievement-tags">
+                                <span class="tag">Thuật toán</span>
+                                <span class="tag">Cấu trúc dũ liệu và giải thuật</span>
+                                <span class="tag">Lập trình thi đấu</span>
+                                <span class="tag">C/C++</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact / Registration Modal -->
+    <div id="contactModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="closeContactModal">&times;</button>
+            <div class="modal-form">
+                <h2>Liên hệ / Đăng ký</h2>
+                <form action="https://api.web3forms.com/submit" method="POST" id="web3form">
+                    <!-- Replace with your Access Key -->
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                    
+                    <div class="form-group">
+                        <label for="name">Họ và tên *</label>
+                        <input type="text" id="name" name="name" required placeholder="Nhập họ và tên của bạn">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Số điện thoại *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Nhập số điện thoại">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Dịch vụ quan tâm</label>
+                        <select id="service" name="service">
+                            <option value="Liên hệ chung">Liên hệ chung</option>
+                            <option value="Gia Sư Tiếng Anh">Gia Sư Tiếng Anh</option>
+                            <option value="Gia Sư Tiếng Anh (Học thử)">Gia Sư Tiếng Anh (Học thử)</option>
+                            <option value="Gia Sư CNTT">Gia Sư CNTT</option>
+                            <option value="PT Calisthenics">PT Calisthenics</option>
+                            <option value="Dịch vụ khác">Khác...</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Lời nhắn</label>
+                        <textarea id="message" name="message" placeholder="Nhập nội dung lời nhắn..."></textarea>
+                    </div>
+                    
+                    <!-- Honeypot Spam Protection -->
+                    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                    <button type="submit" class="submit-btn">Gửi thông tin</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- CV Modal -->
+    <div id="cvModal" class="modal-overlay">
+        <div class="modal-content large">
+            <button class="modal-close" id="closeCvModal">&times;</button>
+            <div class="modal-form">
+                <h2>Hồ sơ năng lực (CV)</h2>
+            </div>
+            <div class="cv-iframe-container">
+                <iframe src="../CV.pdf" title="CV Phi Long"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="../javascript/portfolio.js"></script>
+    <script src="../javascript/responsive.js"></script>
+</body>
+
+</html>

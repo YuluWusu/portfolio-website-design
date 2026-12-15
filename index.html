@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoàng Xuân Phi Long — Software Engineer &amp; AI/ML Builder</title>
+    <meta name="description"
+        content="Portfolio của Hoàng Xuân Phi Long (YuluWusu) — Sinh viên Kỹ thuật Phần mềm HUIT, đam mê lập trình, phát triển hệ thống Full-Stack, Mobile Flutter &amp; AI/ML.">
+    <meta name="author" content="Hoàng Xuân Phi Long">
+    <meta name="keywords"
+        content="Hoàng Xuân Phi Long, Phi Long, YuluWusu, Software Engineer, AI Intern, HUIT, Portfolio, PyTorch, C#, Spring Boot, Flutter">
+    <meta name="theme-color" content="#f8fafc">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://profile-philong.vercel.app/">
+    <meta property="og:title" content="Hoàng Xuân Phi Long — Software Engineer &amp; AI/ML">
+    <meta property="og:description"
+        content="Software Engineering @ HUIT · Đam mê lập trình, xây dựng sản phẩm thực tế &amp; AI/ML.">
+    <meta property="og:image" content="image/PhiLong2.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/x-icon" href="image/falvicon.ico">
+
+    <!-- Preconnect & Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Top Reading Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+    <!-- Ambient Animated Background -->
+    <div class="bg-ambient" aria-hidden="true">
+        <div class="bg-grid"></div>
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="bg-orb orb-3"></div>
+    </div>
+
+    <!-- Fixed Glassmorphic Header -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="#home" class="brand-logo" aria-label="Hoàng Xuân Phi Long Home">
+                Phi Long
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+                <a href="#home" class="nav-link active" data-i18n="nav.home">Trang chủ</a>
+                <a href="#hub" class="nav-link" data-i18n="nav.about">Hồ sơ</a>
+                <a href="#education" class="nav-link" data-i18n="nav.education">Học vấn</a>
+                <a href="#projects" class="nav-link" data-i18n="nav.projects">Dự án</a>
+                <a href="#achievements" class="nav-link" data-i18n="nav.achievements">Thành tựu</a>
+                <a href="#services" class="nav-link" data-i18n="nav.services">Dịch vụ</a>
+            </nav>
+
+            <div class="header-controls">
+                <button class="icon-btn cmd-trigger" id="cmdTrigger" type="button"
+                    aria-label="Mở bảng lệnh nhanh (Ctrl+K)" title="Command Palette (Ctrl+K)">
+                    <i class="fas fa-search"></i>
+                    <span class="kbd-hint">Ctrl K</span>
+                </button>
+
+                <button class="icon-btn lang-toggle" id="langToggle" type="button" aria-label="Đổi ngôn ngữ"
+                    title="Chuyển Tiếng Việt / English">
+                    <i class="fas fa-globe"></i>
+                    <span class="lang-code" id="langCode">VI</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu điều hướng"
+                    aria-expanded="false" aria-controls="mobileDrawer">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+        <div class="mobile-drawer-panel">
+            <div class="mobile-drawer-head">
+                <span class="brand-logo small">Phi Long</span>
+                <button class="icon-btn" id="closeMobileDrawer" type="button" aria-label="Đóng menu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <nav class="mobile-nav-links">
+                <a href="#home" class="mobile-nav-link active" data-i18n="nav.home">Trang chủ</a>
+                <a href="#hub" class="mobile-nav-link" data-i18n="nav.about">Hồ sơ</a>
+                <a href="#education" class="mobile-nav-link" data-i18n="nav.education">Học vấn</a>
+                <a href="#projects" class="mobile-nav-link" data-i18n="nav.projects">Dự án</a>
+                <a href="#achievements" class="mobile-nav-link" data-i18n="nav.achievements">Thành tựu</a>
+                <a href="#services" class="mobile-nav-link" data-i18n="nav.services">Dịch vụ</a>
+            </nav>
+            <div class="mobile-drawer-actions">
+                <button class="btn btn-primary full-width btn-open-cv" type="button">
+                    <i class="fas fa-file-pdf"></i> <span data-i18n="hero.viewCv">Xem CV</span>
+                </button>
+                <button class="btn btn-outline full-width btn-open-contact" type="button">
+                    <i class="fas fa-paper-plane"></i> <span data-i18n="hero.contact">Liên hệ tôi</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- ==================== ZONE 1: HERO SECTION ==================== -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Left Column: Intro & CTAs -->
+                    <div class="hero-copy reveal">
+                        <div class="status-pill">
+                            <span class="pulse-dot"></span>
+                            <span data-i18n="hero.status">Sẵn sàng cho vị trí SWE / AI-ML Intern · HUIT</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            <span class="hero-greeting" data-i18n="hero.greeting">Xin chào, mình là</span>
+                            <span class="hero-name">Hoàng Xuân <span class="gradient-text">Phi Long</span></span>
+                        </h1>
+
+                        <div class="hero-role-line">
+                            <span class="mono-prompt">&gt;_</span>
+                            <span class="typing-output" id="typingOutput">Software Engineer &amp; AI/ML Builder</span>
+                            <span class="typing-caret" aria-hidden="true"></span>
+                        </div>
+
+                        <p class="hero-bio" data-i18n="hero.bio">
+                            Sinh viên ngành Kỹ thuật Phần mềm tại <strong>ĐH Công Thương TP.HCM (HUIT)</strong> với niềm
+                            đam mê lớn dành cho lập trình, xây dựng sản phẩm thực tế và khám phá các công nghệ
+                            <strong>AI/ML</strong>. Mình luôn giữ tinh thần cầu tiến, thích giải quyết những bài toán
+                            khó
+                            và không ngừng trau dồi tư duy kỹ thuật mỗi ngày để tạo ra giá trị thiết thực.
+                        </p>
+
+                        <div class="hero-cta-group">
+                            <a href="#projects" class="btn btn-primary">
+                                <i class="fas fa-rocket"></i>
+                                <span data-i18n="hero.exploreProjects">Khám phá Dự án</span>
+                            </a>
+                            <button class="btn btn-secondary btn-open-cv" type="button">
+                                <i class="fas fa-eye"></i>
+                                <span data-i18n="hero.viewCv">Xem CV</span>
+                            </button>
+                            <a href="CV.pdf" download="HoangXuanPhiLong_CV.pdf" class="btn btn-ghost">
+                                <i class="fas fa-download"></i>
+                                <span data-i18n="hero.downloadCv">Tải CV</span>
+                            </a>
+                        </div>
+
+                        <div class="hero-quick-bar">
+                            <button class="copy-chip" id="copyEmailBtn" type="button"
+                                data-copy="hoanglong150906@gmail.com" title="Sao chép email">
+                                <i class="fas fa-envelope"></i>
+                                <span>hoanglong150906@gmail.com</span>
+                                <i class="far fa-copy copy-icon"></i>
+                            </button>
+
+                            <div class="social-row">
+                                <a href="https://www.linkedin.com/in/phi-long-hoang-xuan-34b508415/" target="_blank"
+                                    rel="noopener noreferrer" class="social-pill linkedin" aria-label="LinkedIn"
+                                    title="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://github.com/YuluWusu" target="_blank" rel="noopener noreferrer"
+                                    class="social-pill" aria-label="GitHub" title="GitHub (@YuluWusu)">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.facebook.com/philong.hoangxuan.54" target="_blank"
+                                    rel="noopener noreferrer" class="social-pill" aria-label="Facebook"
+                                    title="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://www.tiktok.com/@bimecham" target="_blank" rel="noopener noreferrer"
+                                    class="social-pill" aria-label="TikTok" title="TikTok (@bimecham)">
+                                    <i class="fab fa-tiktok"></i>
+                                </a>
+                                <a href="https://www.instagram.com/k.amasea" target="_blank" rel="noopener noreferrer"
+                                    class="social-pill" aria-label="Instagram" title="Instagram (@k.amasea)">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Auto-Cycling Portrait Stage -->
+                    <div class="hero-visual reveal reveal-delay-1">
+                        <div class="portrait-stage" id="portraitStage">
+                            <div class="portrait-glow"></div>
+                            <div class="portrait-frame">
+                                <img src="image/PhiLong2.jpg" alt="Hoàng Xuân Phi Long tại thư viện HUIT"
+                                    class="portrait-slide active" style="object-position: center 15%;"
+                                    fetchpriority="high">
+                                <img src="image/PhiLong.jpg" alt="Hoàng Xuân Phi Long — Khoa CNTT HUIT"
+                                    class="portrait-slide" style="object-position: center 25%;" loading="eager">
+
+                                <div class="portrait-dots" id="portraitDots" aria-label="Chuyển ảnh chân dung">
+                                    <button type="button" class="p-dot active" data-slide="0"
+                                        aria-label="Ảnh 1"></button>
+                                    <button type="button" class="p-dot" data-slide="1" aria-label="Ảnh 2"></button>
+                                </div>
+
+                                <div class="portrait-overlay-bar">
+                                    <span class="mono-tag">@YuluWusu</span>
+                                    <span class="location-tag"><i class="fas fa-map-marker-alt"></i> TP.HCM, VN</span>
+                                </div>
+                            </div>
+
+                            <!-- Floating Credential Chips -->
+                            <div class="float-badge badge-top-left float-anim-1">
+                                <div class="float-badge-icon cyan"><i class="fas fa-microchip"></i></div>
+                                <div>
+                                    <div class="float-badge-val">Software &amp; AI</div>
+                                    <div class="float-badge-lbl" data-i18n="hero.badgeAi">Python · C#/.NET · Flutter
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="float-badge badge-bottom-right float-anim-2">
+                                <div class="float-badge-icon emerald"><i class="fas fa-award"></i></div>
+                                <div>
+                                    <div class="float-badge-val">GPA 3.76 / 4.0</div>
+                                    <div class="float-badge-lbl" data-i18n="hero.badgeGpa">Top 5% · Học bổng Xuất sắc
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="float-badge badge-mid-right float-anim-3">
+                                <div class="float-badge-icon amber"><i class="fas fa-code"></i></div>
+                                <div>
+                                    <div class="float-badge-val">ICPC &amp; OLP.TIN</div>
+                                    <div class="float-badge-lbl" data-i18n="hero.badgeCp">Đam mê Thuật toán</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Impact Metrics Bar -->
+                <div class="metrics-strip reveal reveal-delay-2" id="metricsStrip">
+                    <div class="metric-card spotlight-card">
+                        <div class="metric-value" data-target="3.76" data-decimals="2">3.76</div>
+                        <div class="metric-label" data-i18n="metrics.gpa">GPA tích lũy (/4.0 · 8.93/10)</div>
+                    </div>
+                    <div class="metric-card spotlight-card">
+                        <div class="metric-value" data-target="10" data-suffix="+">10+</div>
+                        <div class="metric-label" data-i18n="metrics.projects">Dự án Phần mềm &amp; AI thực tế</div>
+                    </div>
+                    <div class="metric-card spotlight-card">
+                        <div class="metric-value" data-target="850" data-suffix="+">850+</div>
+                        <div class="metric-label" data-i18n="metrics.toeic">Chứng chỉ Tiếng Anh TOEIC</div>
+                    </div>
+                    <div class="metric-card spotlight-card">
+                        <div class="metric-value" data-target="9" data-suffix="+">9+</div>
+                        <div class="metric-label" data-i18n="metrics.awards">Giải thưởng NCKH &amp; Thi đấu</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ZONE 2: SMART INTERACTIVE PROFILE HUB (TABBED WORKSPACE) ==================== -->
+        <section id="hub" class="section section-alt">
+            <div class="container">
+                <div class="section-header-row reveal">
+                    <div>
+                        <span class="section-eyebrow" data-i18n="hub.eyebrow">KHÁM PHÁ TƯƠNG TÁC</span>
+                        <h2 class="section-title" data-i18n="hub.title">Không gian <span class="gradient-text">Hồ sơ
+                                &amp; Năng lực</span></h2>
+                        <p class="section-subtitle" data-i18n="hub.subtitle">
+                            Chọn từng góc nhìn bên dưới để khám phá cá tính lập trình, hệ sinh thái công nghệ, bảng điểm
+                            đại học và các dịch vụ đồng hành mà không cần cuộn trang dài.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive Workspace Tab Bar (2 Tabs Only: Cá tính & CLI | Công nghệ) -->
+                <div class="hub-tab-bar reveal" id="hubTabBar" role="tablist" aria-label="Chuyển chế độ xem hồ sơ">
+                    <button type="button" class="hub-tab active" data-hub-tab="profile" role="tab" aria-selected="true">
+                        <i class="fas fa-terminal"></i>
+                        <span data-i18n="hub.tabProfile">Cá tính &amp; CLI</span>
+                    </button>
+                    <button type="button" class="hub-tab" data-hub-tab="skills" role="tab" aria-selected="false">
+                        <i class="fas fa-layer-group"></i>
+                        <span data-i18n="hub.tabSkills">Công nghệ</span>
+                    </button>
+                </div>
+
+                <!-- TAB PANEL 1: PROFILE + TERMINAL + BEYOND CODE -->
+                <div class="hub-panel active" id="hubPanel-profile" role="tabpanel">
+                    <div class="bento-grid">
+                        <!-- Interactive Signature Developer Terminal -->
+                        <div class="bento-card bento-terminal">
+                            <div class="terminal-chrome">
+                                <div class="terminal-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="terminal-title">phi-long@huit: ~/signature-cli</div>
+                                <button class="terminal-clear-btn" id="terminalClearBtn" type="button"
+                                    title="Clear terminal">clear</button>
+                            </div>
+
+                            <div class="terminal-body" id="terminalOutput" role="log" aria-live="polite"></div>
+
+                            <div class="terminal-quick-cmds" id="terminalQuickCmds">
+                                <button type="button" class="cmd-chip" data-cmd="whoami">whoami</button>
+                                <button type="button" class="cmd-chip" data-cmd="skills">skills</button>
+                                <button type="button" class="cmd-chip" data-cmd="projects">projects</button>
+                                <button type="button" class="cmd-chip" data-cmd="awards">awards</button>
+                                <button type="button" class="cmd-chip" data-cmd="calisthenics">calisthenics</button>
+                                <button type="button" class="cmd-chip" data-cmd="help">help</button>
+                            </div>
+
+                            <form class="terminal-input-row" id="terminalForm" autocomplete="off">
+                                <label for="terminalInput" class="terminal-prompt">guest@philong:~$</label>
+                                <input type="text" id="terminalInput" class="terminal-input"
+                                    placeholder="Gõ lệnh (vd: help, whoami, projects, cv)..." spellcheck="false">
+                            </form>
+                        </div>
+
+                        <!-- Personal Profile Snapshot -->
+                        <div class="bento-card bento-profile spotlight-card">
+                            <div class="bento-head">
+                                <i class="fas fa-id-badge"></i>
+                                <h3 data-i18n="about.profileTitle">Thông tin Cá nhân</h3>
+                            </div>
+                            <ul class="profile-meta-list">
+                                <li>
+                                    <span class="meta-key" data-i18n="about.metaName">Họ và tên</span>
+                                    <span class="meta-val">Hoàng Xuân Phi Long</span>
+                                </li>
+                                <li>
+                                    <span class="meta-key" data-i18n="about.metaDob">Ngày sinh</span>
+                                    <span class="meta-val">15/09/2006</span>
+                                </li>
+                                <li>
+                                    <span class="meta-key" data-i18n="about.metaOrigin">Quê quán</span>
+                                    <span class="meta-val">Quảng Trị</span>
+                                </li>
+                                <li>
+                                    <span class="meta-key" data-i18n="about.metaResidence">Cư trú</span>
+                                    <span class="meta-val">Tân Phú, TP. Hồ Chí Minh</span>
+                                </li>
+                                <li>
+                                    <span class="meta-key" data-i18n="about.metaMajor">Chuyên ngành</span>
+                                    <span class="meta-val" data-i18n="about.metaMajorVal">Kỹ thuật Phần mềm
+                                        (HUIT)</span>
+                                </li>
+                                <li>
+                                    <span class="meta-key" data-i18n="about.metaPhone">Điện thoại</span>
+                                    <span class="meta-val">
+                                        <button type="button" class="inline-copy-btn" data-copy="0357534303">
+                                            0357 534 303 <i class="far fa-copy"></i>
+                                        </button>
+                                    </span>
+                                </li>
+                            </ul>
+
+                            <div class="languages-compact">
+                                <h4 data-i18n="about.languagesTitle">Ngoại ngữ</h4>
+                                <div class="lang-pills">
+                                    <span class="lang-pill strong"><strong data-i18n="about.langVi">Tiếng Việt</strong>
+                                        ·
+                                        Native</span>
+                                    <span class="lang-pill accent"><strong data-i18n="about.langEn">Tiếng Anh</strong> ·
+                                        TOEIC 850+</span>
+                                    <span class="lang-pill"><strong data-i18n="about.langKr">Tiếng Hàn</strong> ·
+                                        Basic</span>
+                                    <span class="lang-pill"><strong data-i18n="about.langJp">Tiếng Nhật</strong> ·
+                                        Basic</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Beyond Code Full-Width Strip -->
+                        <div class="bento-card bento-beyond-wide spotlight-card">
+                            <div class="bento-head">
+                                <i class="fas fa-bolt"></i>
+                                <h3 data-i18n="about.beyondTitle">Chất riêng Ngoài Dòng Code</h3>
+                            </div>
+                            <p class="beyond-desc" data-i18n="about.beyondDesc">
+                                Với mình, lập trình cũng giống như <strong>Calisthenics</strong> — mọi kỹ năng khó nhất
+                                đều
+                                được xây từ nền tảng cốt lõi, sự kiên trì lặp lại mỗi ngày và tinh thần làm chủ áp lực
+                                trên
+                                sân khấu lớn.
+                            </p>
+                            <div class="beyond-highlights-row">
+                                <div class="beyond-item">
+                                    <i class="fas fa-dumbbell"></i>
+                                    <div>
+                                        <strong data-i18n="about.beyondClub">Chủ nhiệm CLB HUIT Calisthenics</strong>
+                                        <span data-i18n="about.beyondTalent">Giải Tiết mục Đặc sắc nhất HUIT's Got
+                                            Talent 2026</span>
+                                    </div>
+                                </div>
+                                <div class="beyond-item">
+                                    <i class="fas fa-chalkboard-teacher"></i>
+                                    <div>
+                                        <strong data-i18n="about.beyondMentor">Mentor &amp; Gia sư</strong>
+                                        <span data-i18n="about.beyondMentorSub">Truyền đạt C/C++, DSA &amp; Tiếng Anh dễ
+                                            hiểu</span>
+                                    </div>
+                                </div>
+                                <div class="beyond-item">
+                                    <i class="fas fa-certificate"></i>
+                                    <div>
+                                        <strong>AI Agent Programming</strong>
+                                        <span data-i18n="about.beyondCert">Chứng chỉ Data Processing &amp; Code
+                                            Generation</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB PANEL 2: TECHNICAL ARSENAL -->
+                <div class="hub-panel" id="hubPanel-skills" role="tabpanel" hidden>
+                    <div class="bento-card spotlight-card">
+                        <div class="bento-head">
+                            <i class="fas fa-layer-group"></i>
+                            <h3 data-i18n="about.skillsTitle">Hệ sinh thái Công nghệ &amp; Kỹ năng</h3>
+                        </div>
+                        <div class="skills-categories-grid" id="skillsGrid">
+                            <!-- Rendered dynamically by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ALWAYS-VISIBLE SUBSECTION INSIDE HUB: EDUCATION & TRANSCRIPT -->
+                <div id="education" class="hub-education-block reveal">
+                    <div class="hub-sub-head">
+                        <span class="section-eyebrow" data-i18n="education.eyebrow">HỌC VẤN &amp; BẢNG ĐIỂM</span>
+                        <h3 class="hub-sub-title" data-i18n="education.title">Nền tảng <span class="gradient-text">Học
+                                thuật</span></h3>
+                    </div>
+
+                    <div class="education-layout">
+                        <div class="edu-summary-col">
+                            <div class="edu-university-card spotlight-card">
+                                <div class="edu-uni-badge">
+                                    <i class="fas fa-university"></i>
+                                    <span>2024 – <span data-i18n="education.present">Hiện tại</span></span>
+                                </div>
+                                <h3 data-i18n="education.uniName">Đại học Công Thương TP.HCM (HUIT)</h3>
+                                <p class="edu-degree" data-i18n="education.degree">Kỹ sư Công Nghệ Thông Tin — Chuyên
+                                    ngành
+                                    Kỹ thuật Phần mềm</p>
+
+                                <div class="gpa-showcase">
+                                    <div class="gpa-ring">
+                                        <svg viewBox="0 0 100 100" class="gpa-svg">
+                                            <circle cx="50" cy="50" r="42" class="gpa-track"></circle>
+                                            <circle cx="50" cy="50" r="42" class="gpa-progress" id="gpaProgressCircle">
+                                            </circle>
+                                        </svg>
+                                        <div class="gpa-center">
+                                            <strong>3.76</strong>
+                                            <span>/ 4.0</span>
+                                        </div>
+                                    </div>
+                                    <div class="gpa-details">
+                                        <div class="gpa-grade-badge" data-i18n="education.gpaRank">Xếp loại Xuất sắc ·
+                                            Top
+                                            5%</div>
+                                        <p data-i18n="education.gpaScale10">Thang điểm 10: <strong>8.93 / 10</strong>
+                                        </p>
+                                        <p data-i18n="education.gpaFocus">Trọng tâm: Cấu trúc dữ liệu, OOP, CSDL &amp;
+                                            Deep
+                                            Learning</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="scholarship-card spotlight-card">
+                                <h4><i class="fas fa-award"></i> <span data-i18n="education.scholarshipsTitle">Học bổng
+                                        &amp; Danh hiệu</span></h4>
+                                <div class="timeline-list" id="scholarshipsList">
+                                    <!-- Rendered dynamically from data.js -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="transcript-col">
+                            <div class="transcript-card spotlight-card">
+                                <div class="transcript-head">
+                                    <div>
+                                        <h3><i class="fas fa-chart-bar"></i> <span
+                                                data-i18n="education.coursesTitle">Bảng
+                                                điểm Môn Chuyên ngành</span></h3>
+                                        <p data-i18n="education.coursesSub">Các học phần cốt lõi ngành Công nghệ Thông
+                                            tin
+                                        </p>
+                                    </div>
+                                    <div class="transcript-sort">
+                                        <button type="button" class="sort-pill active" data-sort="score"
+                                            data-i18n="education.sortScore">Điểm cao nhất</button>
+                                        <button type="button" class="sort-pill" data-sort="default"
+                                            data-i18n="education.sortDefault">Theo lộ trình</button>
+                                    </div>
+                                </div>
+                                <div class="courses-list" id="coursesList">
+                                    <!-- Rendered dynamically from data.js -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ZONE 3: INTERACTIVE PROJECT STUDIO (MASTER-DETAIL WORKSPACE) ==================== -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header-row reveal">
+                    <div>
+                        <span class="section-eyebrow" data-i18n="projects.eyebrow">DỰ ÁN TIÊU BIỂU &amp; GITHUB</span>
+                        <h2 class="section-title" data-i18n="projects.title">Phòng trưng bày <span
+                                class="gradient-text">Sản phẩm &amp; Nghiên cứu</span></h2>
+                        <p class="section-subtitle" data-i18n="projects.subtitle">
+                            Chọn bất kỳ dự án nào ở danh sách bên trái để xem chi tiết kiến trúc, kết quả đo lường và
+                            liên kết GitHub / Live Demo trực tiếp.
+                        </p>
+                    </div>
+                    <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Lọc dự án">
+                        <button type="button" class="filter-btn active" data-filter="all"
+                            data-i18n="projects.filterAll">Tất cả (6)</button>
+                        <button type="button" class="filter-btn" data-filter="ai" data-i18n="projects.filterAi">AI &amp;
+                            Nghiên cứu</button>
+                        <button type="button" class="filter-btn" data-filter="web" data-i18n="projects.filterWeb">Web
+                            Full-Stack</button>
+                        <button type="button" class="filter-btn" data-filter="app" data-i18n="projects.filterApp">Mobile
+                            App</button>
+                    </div>
+                </div>
+
+                <!-- Master-Detail Split Studio (6 Flagship Projects) -->
+                <div class="project-studio reveal" id="projectStudio">
+                    <div class="project-explorer" id="projectExplorer" role="listbox" aria-label="Danh sách dự án">
+                        <!-- Rendered dynamically -->
+                    </div>
+                    <div class="project-stage spotlight-card" id="projectStage" aria-live="polite">
+                        <!-- Live selected project detail rendered dynamically -->
+                    </div>
+                </div>
+
+                <!-- Side Projects / Developer Lab Shelf -->
+                <div class="devlab-wrap reveal">
+                    <div class="devlab-head">
+                        <div>
+                            <h3 class="devlab-title">
+                                <i class="fas fa-flask"></i>
+                                <span data-i18n="projects.devlabTitle">Góc Dev Lab &amp; Sản phẩm Cá nhân</span>
+                            </h3>
+                            <p class="devlab-subtitle" data-i18n="projects.devlabSubtitle">
+                                Những công cụ nhỏ, tiện ích tự chế và đồ án mình viết để phục vụ nhu cầu thực tế hàng
+                                ngày và thỏa đam mê mày mò của một lập trình viên.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="devlab-grid" id="devlabGrid">
+                        <!-- Rendered dynamically from data.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ZONE 4: ACHIEVEMENTS HORIZONTAL GALLERY & CERTIFICATIONS ==================== -->
+        <section id="achievements" class="section section-alt">
+            <div class="container">
+                <div class="section-header-row reveal">
+                    <div>
+                        <span class="section-eyebrow" data-i18n="achievements.eyebrow">THÀNH TỰU &amp; DẤU ẤN</span>
+                        <h2 class="section-title" data-i18n="achievements.title">Hành trình <span
+                                class="gradient-text">Phát triển</span></h2>
+                        <p class="section-subtitle" data-i18n="achievements.subtitle">
+                            Lướt ngang qua từng cột mốc đáng nhớ hoặc chuyển sang chế độ lưới. Nhấn vào từng ảnh để xem
+                            toàn màn hình.
+                        </p>
+                    </div>
+                    <div class="achievements-toolbar">
+                        <div class="filter-bar" id="achievementFilters" role="tablist" aria-label="Lọc thành tựu">
+                            <button type="button" class="filter-btn active" data-filter="all"
+                                data-i18n="achievements.filterAll">Tất cả (9)</button>
+                            <button type="button" class="filter-btn" data-filter="research"
+                                data-i18n="achievements.filterResearch">Nghiên cứu AI</button>
+                            <button type="button" class="filter-btn" data-filter="cp"
+                                data-i18n="achievements.filterCp">Lập trình thi đấu</button>
+                            <button type="button" class="filter-btn" data-filter="academic"
+                                data-i18n="achievements.filterAcademic">Học thuật &amp; Tài năng</button>
+                        </div>
+
+                        <div class="gallery-controls">
+                            <button type="button" class="icon-btn gallery-arrow" id="achivPrevBtn"
+                                aria-label="Cuộn trái">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button type="button" class="icon-btn gallery-arrow" id="achivNextBtn"
+                                aria-label="Cuộn phải">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                            <button type="button" class="icon-btn" id="achivLayoutToggle"
+                                title="Chuyển dạng ngang / lưới">
+                                <i class="fas fa-th-large" id="achivLayoutIcon"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Horizontal Carousel by default (toggleable to Grid) -->
+                <div class="achievements-track" id="achievementsGrid">
+                    <!-- Rendered dynamically from data.js -->
+                </div>
+
+                <!-- Featured Certifications & Extra Honors (Soft Colored Shadow, No Top Border) -->
+                <div class="honors-spotlight-wrap reveal">
+                    <div class="honors-spotlight-head">
+                        <i class="fas fa-star"></i>
+                        <h3 data-i18n="achievements.honorsHeading">Chứng chỉ &amp; Dấu ấn Khác</h3>
+                    </div>
+                    <div class="honors-ribbon">
+                        <div class="honor-feature-card honor-amber spotlight-card">
+                            <div class="honor-feature-top">
+                                <div class="honor-icon-badge amber"><i class="fas fa-medal"></i></div>
+                                <span class="honor-chip amber">2022 · Tỉnh Quảng Trị</span>
+                            </div>
+                            <h4 data-i18n="achievements.honor1Title">Hội thi Tin học Trẻ tỉnh Quảng Trị</h4>
+                            <p data-i18n="achievements.honor1Desc">Cột mốc khởi đầu niềm đam mê lập trình thi đấu và tư
+                                duy giải thuật từ bậc phổ thông.</p>
+                        </div>
+
+                        <div class="honor-feature-card honor-cyan spotlight-card">
+                            <div class="honor-feature-top">
+                                <div class="honor-icon-badge cyan"><i class="fas fa-robot"></i></div>
+                                <span class="honor-chip cyan" data-i18n="achievements.honor2Chip">Chứng chỉ Chuyên
+                                    môn</span>
+                            </div>
+                            <h4 data-i18n="achievements.honor2Title">AI Agent Programming Certificate</h4>
+                            <p data-i18n="achievements.honor2Desc">Hoàn thành chương trình lập trình AI Agent tập trung
+                                vào Data Processing &amp; Code Generation.</p>
+                        </div>
+
+                        <div class="honor-feature-card honor-emerald spotlight-card">
+                            <div class="honor-feature-top">
+                                <div class="honor-icon-badge emerald"><i class="fas fa-language"></i></div>
+                                <span class="honor-chip emerald">TOEIC 850+</span>
+                            </div>
+                            <h4 data-i18n="achievements.honor3Title">Chứng chỉ Tiếng Anh TOEIC 850+</h4>
+                            <p data-i18n="achievements.honor3Desc">Nền tảng đọc hiểu tài liệu kỹ thuật, paper nghiên cứu
+                                AI quốc tế và giao tiếp chuyên môn tự tin.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== STANDALONE SERVICES & MENTORING SECTION ==================== -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow" data-i18n="services.eyebrow">DỊCH VỤ &amp; ĐỒNG HÀNH</span>
+                    <h2 class="section-title" data-i18n="services.title">Hợp tác &amp; <span class="gradient-text">Hỗ
+                            trợ Chuyên môn</span></h2>
+                    <p class="section-subtitle" data-i18n="services.subtitle">
+                        Ngoài nghiên cứu và phát triển phần mềm, mình nhận kèm 1-1 CNTT, tiếng Anh, huấn luyện
+                        Calisthenics và hỗ trợ kỹ thuật theo nhu cầu.
+                    </p>
+                </div>
+
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Rendered dynamically from data.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT CTA BANNER ==================== -->
+        <section id="contact" class="section section-alt contact-section-wrap">
+            <div class="container">
+                <div class="contact-cta-banner spotlight-card reveal">
+                    <div class="contact-cta-copy">
+                        <span class="section-eyebrow" data-i18n="contact.eyebrow">KẾT NỐI</span>
+                        <h2 data-i18n="contact.title">Cùng kết nối &amp; <span class="gradient-text">hợp tác</span> nhé?</h2>
+                        <p data-i18n="contact.desc">
+                            Dù bạn là nhà tuyển dụng đang tìm kiếm <strong>Software Engineer / AI-ML Intern</strong>,
+                            đồng đội nghiên cứu, hay cần tư vấn gia sư &amp; hợp tác dự án — hộp thư của mình luôn rộng
+                            mở!
+                        </p>
+                        <div class="contact-direct-grid">
+                            <button type="button" class="contact-direct-card" data-copy="hoanglong150906@gmail.com">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="cd-label">Email</span>
+                                    <strong>hoanglong150906@gmail.com</strong>
+                                </div>
+                                <i class="far fa-copy cd-action"></i>
+                            </button>
+                            <button type="button" class="contact-direct-card" data-copy="0357534303">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <span class="cd-label" data-i18n="contact.phone">Điện thoại / Zalo</span>
+                                    <strong>0357 534 303</strong>
+                                </div>
+                                <i class="far fa-copy cd-action"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-cta-actions">
+                        <button class="btn btn-primary btn-lg btn-open-contact" type="button">
+                            <i class="fas fa-paper-plane"></i>
+                            <span data-i18n="contact.openForm">Gửi lời nhắn ngay</span>
+                        </button>
+                        <a href="https://www.linkedin.com/in/phi-long-hoang-xuan-34b508415/" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        <a href="https://github.com/YuluWusu" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-ghost btn-lg">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/YuluWusu</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== MINIMAL FOOTER (BASIC INFO ONLY) ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="brand-logo small">Phi Long</a>
+                <span class="footer-sep">·</span>
+                <p data-i18n="footer.tagline">Hoàng Xuân Phi Long · TP. Hồ Chí Minh</p>
+            </div>
+
+            <div class="footer-meta">
+                <span>&copy; <span id="currentYear">2026</span> Hoàng Xuân Phi Long</span>
+                <button type="button" class="footer-kbd-btn" id="footerCmdBtn" title="Mở tìm kiếm nhanh">
+                    <kbd>Ctrl</kbd> + <kbd>K</kbd>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Scroll-To-Top Button with SVG Progress Ring -->
+    <button class="scroll-top-btn" id="scrollTopBtn" type="button" aria-label="Cuộn lên đầu trang"
+        title="Lên đầu trang">
+        <svg class="scroll-top-ring" viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="21" class="ring-bg"></circle>
+            <circle cx="24" cy="24" r="21" class="ring-fill" id="scrollTopRing"></circle>
+        </svg>
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- ==================== MODALS ==================== -->
+
+    <!-- 1. Command Palette Modal (Ctrl+K) -->
+    <div class="modal-overlay" id="cmdModal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-label="Command Palette">
+        <div class="modal-dialog cmd-dialog">
+            <div class="cmd-search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="cmdInput" placeholder="Tìm nhanh trang, dự án, hành động..." autocomplete="off">
+                <kbd class="esc-kbd">ESC</kbd>
+            </div>
+            <div class="cmd-list" id="cmdList" role="listbox"></div>
+            <div class="cmd-footer">
+                <span><kbd>↑</kbd><kbd>↓</kbd> <span data-i18n="cmd.navigate">di chuyển</span></span>
+                <span><kbd>Enter</kbd> <span data-i18n="cmd.select">chọn</span></span>
+                <span><kbd>Esc</kbd> <span data-i18n="cmd.close">đóng</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Achievement Lightbox Modal -->
+    <div class="modal-overlay" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-label="Xem ảnh thành tựu">
+        <div class="modal-dialog lightbox-dialog">
+            <button class="modal-close-btn" data-close-modal="lightboxModal" type="button" aria-label="Đóng">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Ảnh trước">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Ảnh tiếp theo">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="lightbox-media">
+                <img id="lightboxImg" src="" alt="">
+            </div>
+            <div class="lightbox-caption">
+                <div class="lightbox-date" id="lightboxDate"></div>
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+                <div class="lightbox-tags" id="lightboxTags"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. CV Viewer Modal -->
+    <div class="modal-overlay" id="cvModal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="cvModalTitle">
+        <div class="modal-dialog cv-dialog">
+            <div class="cv-modal-head">
+                <div>
+                    <h2 id="cvModalTitle" data-i18n="cvModal.title">Hồ sơ Năng lực (CV)</h2>
+                    <p>Hoang Xuan Phi Long — Software Engineer / AI Intern</p>
+                </div>
+                <div class="cv-modal-actions">
+                    <a href="CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                        <i class="fas fa-external-link-alt"></i> <span data-i18n="cvModal.openTab">Mở tab mới</span>
+                    </a>
+                    <a href="CV.pdf" download="HoangXuanPhiLong_CV.pdf" class="btn btn-primary btn-sm">
+                        <i class="fas fa-download"></i> <span data-i18n="hero.downloadCv">Tải CV</span>
+                    </a>
+                    <button class="modal-close-btn inline" data-close-modal="cvModal" type="button" aria-label="Đóng">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="cv-frame-wrap">
+                <iframe src="CV.pdf" title="CV Hoàng Xuân Phi Long" id="cvIframe"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Contact & Service Registration Modal -->
+    <div class="modal-overlay" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="contactModalTitle">
+        <div class="modal-dialog contact-dialog">
+            <button class="modal-close-btn" data-close-modal="contactModal" type="button" aria-label="Đóng">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="contact-modal-head">
+                <span class="section-eyebrow" data-i18n="contactModal.eyebrow">LIÊN HỆ &amp; ĐĂNG KÝ</span>
+                <h2 id="contactModalTitle" data-i18n="contactModal.title">Gửi lời nhắn cho Phi Long</h2>
+                <p data-i18n="contactModal.subtitle">Mình thường phản hồi trong vòng 24 giờ qua Email hoặc Zalo/SĐT.</p>
+            </div>
+
+            <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                <input type="hidden" name="subject" value="Tin nhắn mới từ Portfolio Phi Long">
+                <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
+
+                <div class="form-row-2">
+                    <div class="form-field">
+                        <label for="cfName" data-i18n="contactModal.nameLabel">Họ và tên *</label>
+                        <input type="text" id="cfName" name="name" required placeholder="Nguyễn Văn A">
+                    </div>
+                    <div class="form-field">
+                        <label for="cfPhone" data-i18n="contactModal.phoneLabel">Số điện thoại / Email *</label>
+                        <input type="text" id="cfPhone" name="contact" required placeholder="09xx xxx xxx / email">
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="cfService" data-i18n="contactModal.topicLabel">Chủ đề / Dịch vụ quan tâm</label>
+                    <select id="cfService" name="service">
+                        <option value="Tuyển dụng / Thực tập SWE - AI">Tuyển dụng / Thực tập SWE - AI</option>
+                        <option value="Hợp tác dự án / Nghiên cứu">Hợp tác dự án / Nghiên cứu</option>
+                        <option value="Liên hệ chung" selected>Liên hệ chung</option>
+                        <option value="Gia Sư Tiếng Anh">Gia Sư Tiếng Anh (80k/giờ)</option>
+                        <option value="Gia Sư Tiếng Anh (Học thử)">Gia Sư Tiếng Anh — Học thử miễn phí</option>
+                        <option value="Gia Sư CNTT & Cải Thiện GPA">Gia Sư CNTT &amp; Cải Thiện GPA</option>
+                        <option value="PT Calisthenics & Thể Thao">PT Calisthenics &amp; Thể Thao</option>
+                        <option value="Editor Video & Thiết Kế Banner">Editor Video &amp; Thiết Kế Banner</option>
+                        <option value="Sửa Chữa Máy Tính & Laptop">Sửa Chữa Máy Tính &amp; Laptop</option>
+                        <option value="Thiết Kế Website (Nhận thông báo)">Thiết Kế Website (Đăng ký nhận thông báo)
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="cfMessage" data-i18n="contactModal.messageLabel">Lời nhắn chi tiết *</label>
+                    <textarea id="cfMessage" name="message" rows="4" required
+                        placeholder="Chia sẻ nhu cầu, vị trí tuyển dụng hoặc lịch học mong muốn của bạn..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary full-width" id="contactSubmitBtn">
+                    <i class="fas fa-paper-plane"></i>
+                    <span data-i18n="contactModal.submit">Gửi thông tin</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="javascript/data.js"></script>
+    <script src="javascript/app.js"></script>
+</body>
+
+</html>
