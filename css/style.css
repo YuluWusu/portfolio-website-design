@@ -2380,23 +2380,33 @@ button {
     border-color: var(--accent-border);
 }
 
-.courses-list {
+.transcript-filters {
     display: flex;
-    flex-direction: column;
-    gap: 11px;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.courses-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
 }
 
 .course-row {
-    padding: 11px 14px;
+    padding: 11px 13px;
     border-radius: var(--radius-sm);
     background: var(--bg-elevated);
     border: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     transition: border-color var(--transition-fast), transform var(--transition-fast);
 }
 
 .course-row:hover {
     border-color: var(--accent-border);
-    transform: translateX(3px);
+    transform: translateY(-2px);
 }
 
 .course-row-top {
@@ -3296,6 +3306,7 @@ kbd {
     .achievements-track.grid-mode,
     .services-grid,
     .devlab-grid,
+    .courses-list,
     .contact-direct-grid,
     .form-row-2 {
         grid-template-columns: 1fr;

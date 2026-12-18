@@ -17,6 +17,7 @@
         selectedProjectId: DATA.projects[0]?.id || null,
         achievementFilter: 'all',
         achievementGridMode: false,
+        courseFilter: 'all',
         courseSort: 'score',
         portraitIndex: 0,
         lightboxIndex: 0,
@@ -553,7 +554,13 @@
         const list = document.getElementById('coursesList');
         if (!list) return;
 
-        const items = [...DATA.courses];
+        let items = [...DATA.courses];
+        if (state.courseFilter === 'top') {
+            items = items.filter((c) => c.score >= 9.5);
+        } else if (state.courseFilter === 'major' || state.courseFilter === 'core') {
+            items = items.filter((c) => c.group === state.courseFilter);
+        }
+
         if (state.courseSort === 'score') {
             items.sort((a, b) => b.score - a.score);
         }
@@ -1197,12 +1204,21 @@ Location : Tan Phu District, Ho Chi Minh City`;
             });
         });
 
-        // Course sorting
+        // Course sorting & filtering
         document.querySelectorAll('.transcript-sort .sort-pill').forEach((btn) => {
             btn.addEventListener('click', () => {
                 document.querySelectorAll('.transcript-sort .sort-pill').forEach((b) => b.classList.remove('active'));
                 btn.classList.add('active');
                 state.courseSort = btn.getAttribute('data-sort');
+                renderCourses();
+            });
+        });
+
+        document.querySelectorAll('#courseFilters .sort-pill').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#courseFilters .sort-pill').forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+                state.courseFilter = btn.getAttribute('data-course-filter');
                 renderCourses();
             });
         });

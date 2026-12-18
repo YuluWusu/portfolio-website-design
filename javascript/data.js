@@ -108,7 +108,11 @@ window.PORTFOLIO_DATA = {
                 gpaFocus: 'Trọng tâm: Cấu trúc dữ liệu, OOP, CSDL &amp; Deep Learning',
                 scholarshipsTitle: 'Học bổng & Danh hiệu',
                 coursesTitle: 'Bảng điểm Môn Chuyên ngành',
-                coursesSub: 'Các học phần cốt lõi ngành Công nghệ Thông tin',
+                coursesSub: '16 học phần cốt lõi ngành Công nghệ Thông tin',
+                filterAll: 'Tất cả (16)',
+                filterTop: '9.5+',
+                filterMajor: 'Chuyên ngành',
+                filterCore: 'Nền tảng',
                 sortScore: 'Điểm cao nhất',
                 sortDefault: 'Theo lộ trình'
             },
@@ -266,7 +270,11 @@ window.PORTFOLIO_DATA = {
                 gpaFocus: 'Focus: Data Structures &amp; Algorithms, OOP, Databases &amp; Deep Learning',
                 scholarshipsTitle: 'Scholarships & Honors',
                 coursesTitle: 'Core CS Coursework',
-                coursesSub: 'Selected high-scoring major subjects',
+                coursesSub: '16 selected Information Technology subjects',
+                filterAll: 'All (16)',
+                filterTop: '9.5+',
+                filterMajor: 'Software & AI',
+                filterCore: 'Foundations',
                 sortScore: 'Highest First',
                 sortDefault: 'Curriculum Order'
             },
@@ -900,6 +908,11 @@ window.PORTFOLIO_DATA = {
 
     scholarships: [
         {
+            icon: 'fas fa-trophy',
+            title: { vi: 'Danh hiệu Sinh viên Giỏi', en: 'Distinguished Student Award' },
+            period: { vi: 'Toàn năm học 2025–2026', en: 'Academic Year 2025–2026' }
+        },
+        {
             icon: 'fas fa-crown',
             title: { vi: 'Học bổng Khuyến học Loại Xuất Sắc', en: 'Excellence Academic Scholarship' },
             period: { vi: 'Học kỳ I · Năm học 2025–2026', en: 'Semester I · Academic Year 2025–2026' }
@@ -922,17 +935,22 @@ window.PORTFOLIO_DATA = {
     ],
 
     courses: [
-        { name: { vi: 'Thiết kế Web', en: 'Web Design' }, score: 10.0 },
-        { name: { vi: 'Thực hành Cơ sở Dữ liệu', en: 'Database Systems Lab' }, score: 10.0 },
-        { name: { vi: 'Thực hành Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms Lab' }, score: 10.0 },
-        { name: { vi: 'Lập trình Hướng đối tượng (OOP)', en: 'Object-Oriented Programming' }, score: 9.8 },
-        { name: { vi: 'Thực hành Lập trình Hướng đối tượng', en: 'Object-Oriented Programming Lab' }, score: 9.8 },
-        { name: { vi: 'Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms' }, score: 9.5 },
-        { name: { vi: 'Thực hành Nhập môn Lập trình', en: 'Intro to Programming Lab' }, score: 9.3 },
-        { name: { vi: 'Nhập môn Lập trình', en: 'Introduction to Programming' }, score: 9.2 },
-        { name: { vi: 'Cơ sở Dữ liệu', en: 'Database Systems' }, score: 9.2 },
-        { name: { vi: 'Mạng Máy tính', en: 'Computer Networks' }, score: 8.1 },
-        { name: { vi: 'Kiến trúc Máy tính', en: 'Computer Architecture' }, score: 7.9 }
+        { name: { vi: 'Thiết kế Web', en: 'Web Design' }, score: 10.0, group: 'major' },
+        { name: { vi: 'Thực hành Cơ sở Dữ liệu', en: 'Database Systems Lab' }, score: 10.0, group: 'core' },
+        { name: { vi: 'Thực hành Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms Lab' }, score: 10.0, group: 'core' },
+        { name: { vi: 'Lập trình Hướng đối tượng (OOP)', en: 'Object-Oriented Programming' }, score: 9.8, group: 'core' },
+        { name: { vi: 'Thực hành Lập trình Hướng đối tượng', en: 'Object-Oriented Programming Lab' }, score: 9.8, group: 'core' },
+        { name: { vi: 'Anh văn Chuyên ngành', en: 'English for Information Technology' }, score: 9.6, group: 'major' },
+        { name: { vi: 'Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms' }, score: 9.5, group: 'core' },
+        { name: { vi: 'Thực hành Phân tích Thiết kế HTTT', en: 'IS Analysis & Design Lab' }, score: 9.5, group: 'major' },
+        { name: { vi: 'Lập trình Web', en: 'Web Programming' }, score: 9.4, group: 'major' },
+        { name: { vi: 'Học máy', en: 'Machine Learning' }, score: 9.3, group: 'major' },
+        { name: { vi: 'Thực hành Nhập môn Lập trình', en: 'Intro to Programming Lab' }, score: 9.3, group: 'core' },
+        { name: { vi: 'Nhập môn Lập trình', en: 'Introduction to Programming' }, score: 9.2, group: 'core' },
+        { name: { vi: 'Cơ sở Dữ liệu', en: 'Database Systems' }, score: 9.2, group: 'core' },
+        { name: { vi: 'Công nghệ Java', en: 'Java Technology' }, score: 8.9, group: 'major' },
+        { name: { vi: 'Mạng Máy tính', en: 'Computer Networks' }, score: 8.1, group: 'core' },
+        { name: { vi: 'Kiến trúc Máy tính', en: 'Computer Architecture' }, score: 7.9, group: 'core' }
     ],
 
     services: [
