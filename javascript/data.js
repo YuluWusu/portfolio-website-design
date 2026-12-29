@@ -68,8 +68,8 @@ window.PORTFOLIO_DATA = {
             projects: {
                 eyebrow: 'DỰ ÁN TIÊU BIỂU & GITHUB',
                 title: 'Phòng trưng bày <span class="gradient-text">Sản phẩm &amp; Nghiên cứu</span>',
-                subtitle: '7 dự án trọng tâm về AI, Mobile Flutter và Web Full-Stack. Chọn từng dự án bên trái để xem chi tiết kiến trúc và mã nguồn GitHub.',
-                filterAll: 'Tất cả (7)',
+                subtitle: '6 dự án trọng tâm về AI, Mobile và Web Full-Stack. Chọn từng dự án bên trái để xem chi tiết kiến trúc và mã nguồn GitHub.',
+                filterAll: 'Tất cả (6)',
                 filterAi: 'AI & Nghiên cứu',
                 filterWeb: 'Web Full-Stack',
                 filterApp: 'Mobile App',
@@ -77,7 +77,7 @@ window.PORTFOLIO_DATA = {
                 sourceCode: 'Mã nguồn GitHub',
                 researchPrivate: 'Nghiên cứu Khoa học',
                 devlabTitle: 'Góc Dev Lab & Sản phẩm Cá nhân',
-                devlabSubtitle: 'Những công cụ nhỏ, tiện ích tự chế và đồ án mình viết để phục vụ nhu cầu thực tế hàng ngày và thỏa đam mê mày mò của một lập trình viên.'
+                devlabSubtitle: 'Những ứng dụng cá nhân, công cụ tự chế và đồ án mình viết để phục vụ nhu cầu thực tế hàng ngày và thỏa đam mê mày mò của một lập trình viên.'
             },
             achievements: {
                 eyebrow: 'THÀNH TỰU & DẤU ẤN',
@@ -108,13 +108,14 @@ window.PORTFOLIO_DATA = {
                 gpaFocus: 'Trọng tâm: Cấu trúc dữ liệu, OOP, CSDL &amp; Deep Learning',
                 scholarshipsTitle: 'Học bổng & Danh hiệu',
                 coursesTitle: 'Bảng điểm Môn Chuyên ngành',
-                coursesSub: '18 học phần cốt lõi ngành Công nghệ Thông tin',
+                coursesSub: '18 học phần tiêu biểu sắp xếp theo học kỳ & điểm tổng kết',
                 filterAll: 'Tất cả (18)',
                 filterTop: '9.5+',
-                filterMajor: 'Chuyên ngành',
-                filterCore: 'Nền tảng',
+                filterHk1_2627: 'HK1 26–27',
+                filterHk1_2526: 'HK1 25–26',
+                filterY1: 'Năm nhất (24–25)',
                 sortScore: 'Điểm cao nhất',
-                sortDefault: 'Theo lộ trình'
+                sortDefault: 'Theo học kỳ'
             },
             services: {
                 eyebrow: 'DỊCH VỤ & ĐỒNG HÀNH',
@@ -241,8 +242,8 @@ window.PORTFOLIO_DATA = {
             projects: {
                 eyebrow: 'FEATURED & GITHUB PROJECTS',
                 title: 'Interactive <span class="gradient-text">Project Studio</span>',
-                subtitle: '7 flagship projects across AI research, Flutter mobile, and full-stack web. Select any project on the left to inspect its architecture.',
-                filterAll: 'All (7)',
+                subtitle: '6 flagship projects across AI research, Flutter mobile, and full-stack web. Select any project on the left to inspect its architecture.',
+                filterAll: 'All (6)',
                 filterAi: 'AI & Research',
                 filterWeb: 'Web Full-Stack',
                 filterApp: 'Mobile App',
@@ -250,7 +251,7 @@ window.PORTFOLIO_DATA = {
                 sourceCode: 'GitHub Repo',
                 researchPrivate: 'Scientific Research',
                 devlabTitle: 'Dev Lab & Personal Builds',
-                devlabSubtitle: 'Handcrafted developer utilities, personal tools, and coursework experiments built to solve everyday problems and explore new ideas.'
+                devlabSubtitle: 'Personal apps, developer utilities, and coursework experiments built to solve everyday problems and explore new ideas.'
             },
             achievements: {
                 eyebrow: 'ACHIEVEMENTS & MILESTONES',
@@ -281,13 +282,14 @@ window.PORTFOLIO_DATA = {
                 gpaFocus: 'Focus: Data Structures &amp; Algorithms, OOP, Databases &amp; Deep Learning',
                 scholarshipsTitle: 'Scholarships & Honors',
                 coursesTitle: 'Core CS Coursework',
-                coursesSub: '18 selected Information Technology subjects',
+                coursesSub: '18 selected IT subjects organized by semester & final grade',
                 filterAll: 'All (18)',
                 filterTop: '9.5+',
-                filterMajor: 'Software & AI',
-                filterCore: 'Foundations',
+                filterHk1_2627: 'Sem 1 · 26–27',
+                filterHk1_2526: 'Sem 1 · 25–26',
+                filterY1: 'Year 1 (24–25)',
                 sortScore: 'Highest First',
-                sortDefault: 'Curriculum Order'
+                sortDefault: 'By Semester'
             },
             services: {
                 eyebrow: 'SERVICES & MENTORING',
@@ -461,7 +463,7 @@ window.PORTFOLIO_DATA = {
         },
         {
             id: 'longspend-flutter',
-            featured: true,
+            featured: false,
             category: 'app',
             badgeType: 'default',
             stars: 1,
@@ -997,24 +999,31 @@ window.PORTFOLIO_DATA = {
     ],
 
     courses: [
-        { name: { vi: 'Thiết kế Web', en: 'Web Design' }, score: 10.0, group: 'major' },
-        { name: { vi: 'Thực hành Cơ sở Dữ liệu', en: 'Database Systems Lab' }, score: 10.0, group: 'core' },
-        { name: { vi: 'Thực hành Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms Lab' }, score: 10.0, group: 'core' },
-        { name: { vi: 'Lập trình Hướng đối tượng (OOP)', en: 'Object-Oriented Programming' }, score: 9.8, group: 'core' },
-        { name: { vi: 'Thực hành Lập trình Hướng đối tượng', en: 'Object-Oriented Programming Lab' }, score: 9.8, group: 'core' },
-        { name: { vi: 'Lập trình Web', en: 'Web Programming' }, score: 9.6, group: 'major' },
-        { name: { vi: 'Anh văn Chuyên ngành', en: 'English for Information Technology' }, score: 9.6, group: 'major' },
-        { name: { vi: 'Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms' }, score: 9.5, group: 'core' },
-        { name: { vi: 'Phát triển Ứng dụng Di động', en: 'Mobile Application Development' }, score: 9.4, group: 'major' },
-        { name: { vi: 'Học máy', en: 'Machine Learning' }, score: 9.3, group: 'major' },
-        { name: { vi: 'Thực hành Nhập môn Lập trình', en: 'Intro to Programming Lab' }, score: 9.3, group: 'core' },
-        { name: { vi: 'Nhập môn Lập trình', en: 'Introduction to Programming' }, score: 9.2, group: 'core' },
-        { name: { vi: 'Cơ sở Dữ liệu', en: 'Database Systems' }, score: 9.2, group: 'core' },
-        { name: { vi: 'Công nghệ Java', en: 'Java Technology' }, score: 8.9, group: 'major' },
-        { name: { vi: 'Thực hành Phân tích Thiết kế HTTT', en: 'IS Analysis & Design Lab' }, score: 8.9, group: 'major' },
-        { name: { vi: 'Thực hành Học máy', en: 'Machine Learning Lab' }, score: 8.8, group: 'major' },
-        { name: { vi: 'Mạng Máy tính', en: 'Computer Networks' }, score: 8.1, group: 'core' },
-        { name: { vi: 'Kiến trúc Máy tính', en: 'Computer Architecture' }, score: 7.9, group: 'core' }
+        /* HK1 (2026 - 2027) */
+        { name: { vi: 'Lập trình Web', en: 'Web Programming' }, score: 9.6, semId: 'hk1_2627', semLabel: { vi: 'HK1 (2026–2027)', en: 'Sem 1 (2026–2027)' }, semShort: 'HK1 26–27', credits: 3 },
+        { name: { vi: 'Anh văn Chuyên ngành', en: 'English for IT' }, score: 9.6, semId: 'hk1_2627', semLabel: { vi: 'HK1 (2026–2027)', en: 'Sem 1 (2026–2027)' }, semShort: 'HK1 26–27', credits: 2 },
+        { name: { vi: 'Phát triển Ứng dụng Di động', en: 'Mobile App Development' }, score: 9.4, semId: 'hk1_2627', semLabel: { vi: 'HK1 (2026–2027)', en: 'Sem 1 (2026–2027)' }, semShort: 'HK1 26–27', credits: 3 },
+        { name: { vi: 'Học máy', en: 'Machine Learning' }, score: 9.3, semId: 'hk1_2627', semLabel: { vi: 'HK1 (2026–2027)', en: 'Sem 1 (2026–2027)' }, semShort: 'HK1 26–27', credits: 3 },
+        { name: { vi: 'Công nghệ Java', en: 'Java Technology' }, score: 8.9, semId: 'hk1_2627', semLabel: { vi: 'HK1 (2026–2027)', en: 'Sem 1 (2026–2027)' }, semShort: 'HK1 26–27', credits: 3 },
+        { name: { vi: 'Thực hành Phân tích Thiết kế HTTT', en: 'IS Analysis & Design Lab' }, score: 8.9, semId: 'hk1_2627', semLabel: { vi: 'HK1 (2026–2027)', en: 'Sem 1 (2026–2027)' }, semShort: 'HK1 26–27', credits: 1 },
+        { name: { vi: 'Thực hành Học máy', en: 'Machine Learning Lab' }, score: 8.7, semId: 'hk1_2627', semLabel: { vi: 'HK1 (2026–2027)', en: 'Sem 1 (2026–2027)' }, semShort: 'HK1 26–27', credits: 1 },
+
+        /* HK1 (2025 - 2026) */
+        { name: { vi: 'Thiết kế Web', en: 'Web Design' }, score: 10.0, semId: 'hk1_2526', semLabel: { vi: 'HK1 (2025–2026)', en: 'Sem 1 (2025–2026)' }, semShort: 'HK1 25–26', credits: 3 },
+        { name: { vi: 'Thực hành Cơ sở Dữ liệu', en: 'Database Systems Lab' }, score: 10.0, semId: 'hk1_2526', semLabel: { vi: 'HK1 (2025–2026)', en: 'Sem 1 (2025–2026)' }, semShort: 'HK1 25–26', credits: 1 },
+        { name: { vi: 'Lập trình Hướng đối tượng (OOP)', en: 'Object-Oriented Programming' }, score: 9.8, semId: 'hk1_2526', semLabel: { vi: 'HK1 (2025–2026)', en: 'Sem 1 (2025–2026)' }, semShort: 'HK1 25–26', credits: 2 },
+        { name: { vi: 'Thực hành Lập trình Hướng đối tượng', en: 'OOP Lab' }, score: 9.8, semId: 'hk1_2526', semLabel: { vi: 'HK1 (2025–2026)', en: 'Sem 1 (2025–2026)' }, semShort: 'HK1 25–26', credits: 1 },
+        { name: { vi: 'Cơ sở Dữ liệu', en: 'Database Systems' }, score: 9.2, semId: 'hk1_2526', semLabel: { vi: 'HK1 (2025–2026)', en: 'Sem 1 (2025–2026)' }, semShort: 'HK1 25–26', credits: 3 },
+        { name: { vi: 'Mạng Máy tính', en: 'Computer Networks' }, score: 8.1, semId: 'hk1_2526', semLabel: { vi: 'HK1 (2025–2026)', en: 'Sem 1 (2025–2026)' }, semShort: 'HK1 25–26', credits: 3 },
+
+        /* HK2 (2024 - 2025) */
+        { name: { vi: 'Thực hành Cấu trúc Dữ liệu & Giải thuật', en: 'DSA Lab' }, score: 10.0, semId: 'hk2_2425', semLabel: { vi: 'HK2 (2024–2025)', en: 'Sem 2 (2024–2025)' }, semShort: 'HK2 24–25', credits: 2 },
+        { name: { vi: 'Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms' }, score: 9.5, semId: 'hk2_2425', semLabel: { vi: 'HK2 (2024–2025)', en: 'Sem 2 (2024–2025)' }, semShort: 'HK2 24–25', credits: 2 },
+        { name: { vi: 'Kiến trúc Máy tính', en: 'Computer Architecture' }, score: 7.9, semId: 'hk2_2425', semLabel: { vi: 'HK2 (2024–2025)', en: 'Sem 2 (2024–2025)' }, semShort: 'HK2 24–25', credits: 3 },
+
+        /* HK1 (2024 - 2025) */
+        { name: { vi: 'Thực hành Nhập môn Lập trình', en: 'Intro to Programming Lab' }, score: 9.3, semId: 'hk1_2425', semLabel: { vi: 'HK1 (2024–2025)', en: 'Sem 1 (2024–2025)' }, semShort: 'HK1 24–25', credits: 2 },
+        { name: { vi: 'Nhập môn Lập trình', en: 'Introduction to Programming' }, score: 9.1, semId: 'hk1_2425', semLabel: { vi: 'HK1 (2024–2025)', en: 'Sem 1 (2024–2025)' }, semShort: 'HK1 24–25', credits: 3 }
     ],
 
     services: [

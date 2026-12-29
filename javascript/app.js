@@ -18,7 +18,7 @@
         achievementFilter: 'all',
         achievementGridMode: false,
         courseFilter: 'all',
-        courseSort: 'score',
+        courseSort: 'default',
         serviceFilter: 'all',
         servicesExpanded: false,
         portraitIndex: 0,
@@ -414,8 +414,10 @@
         if (!grid) return;
 
         const sideProjects = DATA.projects.filter((p) => !p.featured);
-        grid.innerHTML = sideProjects.map((p) => `
-            <article class="devlab-card spotlight-card">
+        const makeFirstWide = sideProjects.length % 2 === 1;
+
+        grid.innerHTML = sideProjects.map((p, idx) => `
+            <article class="devlab-card spotlight-card ${makeFirstWide && idx === 0 ? 'featured-lab' : ''}">
                 <div class="devlab-card-top">
                     <span class="devlab-tag ${p.demo ? 'live' : ''}">${esc(p.badge[state.lang])}</span>
                     ${p.stars ? `<span class="pli-badges"><i class="fas fa-star" style="color:#f59e0b;"></i> ${p.stars}</span>` : ''}
@@ -424,7 +426,7 @@
                 <p>${esc(p.summary[state.lang])}</p>
                 <div class="devlab-card-foot">
                     <div class="skill-tags-wrap">
-                        ${p.tech.slice(0, 3).map((tech) => `<span class="tech-pill">${esc(tech)}</span>`).join('')}
+                        ${p.tech.slice(0, makeFirstWide && idx === 0 ? 5 : 3).map((tech) => `<span class="tech-pill">${esc(tech)}</span>`).join('')}
                     </div>
                     <div class="devlab-links">
                         ${p.demo ? `
@@ -553,6 +555,25 @@
         `).join('');
     }
 
+    function renderCourseRow(c, idx, showSemTag) {
+        const isPerfect = c.score >= 9.8;
+        const pct = Math.min(100, Math.round((c.score / 10) * 100));
+        return `
+            <div class="course-row card-enter" style="animation-delay: ${Math.min(idx, 10) * 28}ms;">
+                <div class="course-row-top">
+                    <div class="course-meta-inline">
+                        <span class="course-name">${esc(c.name[state.lang])}</span>
+                        ${showSemTag ? `<span class="course-sem-tag">${esc(c.semShort)}</span>` : ''}
+                    </div>
+                    <span class="course-score ${isPerfect ? 'perfect' : ''}">${c.score.toFixed(1)} / 10</span>
+                </div>
+                <div class="course-bar-track">
+                    <div class="course-bar-fill ${isPerfect ? 'perfect' : ''}" style="width: ${pct}%"></div>
+                </div>
+            </div>
+        `;
+    }
+
     function renderCourses() {
         const list = document.getElementById('coursesList');
         if (!list) return;
@@ -560,29 +581,41 @@
         let items = [...DATA.courses];
         if (state.courseFilter === 'top') {
             items = items.filter((c) => c.score >= 9.5);
-        } else if (state.courseFilter === 'major' || state.courseFilter === 'core') {
-            items = items.filter((c) => c.group === state.courseFilter);
+        } else if (state.courseFilter === 'hk1_2627' || state.courseFilter === 'hk1_2526') {
+            items = items.filter((c) => c.semId === state.courseFilter);
+        } else if (state.courseFilter === 'y1_2425') {
+            items = items.filter((c) => c.semId === 'hk2_2425' || c.semId === 'hk1_2425');
         }
 
         if (state.courseSort === 'score') {
             items.sort((a, b) => b.score - a.score);
+            list.classList.remove('grouped-mode');
+            list.innerHTML = items.map((c, idx) => renderCourseRow(c, idx, true)).join('');
+            return;
         }
 
-        list.innerHTML = items.map((c, idx) => {
-            const isPerfect = c.score >= 9.8;
-            const pct = Math.min(100, Math.round((c.score / 10) * 100));
-            return `
-                <div class="course-row card-enter" style="animation-delay: ${idx * 30}ms;">
-                    <div class="course-row-top">
-                        <span class="course-name">${esc(c.name[state.lang])}</span>
-                        <span class="course-score ${isPerfect ? 'perfect' : ''}">${c.score.toFixed(1)} / 10</span>
-                    </div>
-                    <div class="course-bar-track">
-                        <div class="course-bar-fill ${isPerfect ? 'perfect' : ''}" style="width: ${pct}%"></div>
-                    </div>
+        // Grouped by semester (newest semester first)
+        list.classList.add('grouped-mode');
+        const semOrder = ['hk1_2627', 'hk1_2526', 'hk2_2425', 'hk1_2425'];
+        const groups = semOrder
+            .map((semId) => {
+                const groupItems = items.filter((c) => c.semId === semId);
+                return groupItems.length ? { semId, label: groupItems[0].semLabel[state.lang], items: groupItems } : null;
+            })
+            .filter(Boolean);
+
+        const unit = state.lang === 'vi' ? 'môn' : 'courses';
+        list.innerHTML = groups.map((g) => `
+            <div class="course-sem-group">
+                <div class="course-sem-header">
+                    <span class="course-sem-title"><i class="far fa-calendar-alt"></i> ${esc(g.label)}</span>
+                    <span class="course-sem-count">${g.items.length} ${unit}</span>
                 </div>
-            `;
-        }).join('');
+                <div class="course-sem-grid">
+                    ${g.items.map((c, idx) => renderCourseRow(c, idx, false)).join('')}
+                </div>
+            </div>
+        `).join('');
     }
 
     function populateServiceSelect() {
@@ -793,18 +826,18 @@ Focus  : Full-Stack, Flutter Mobile, .NET Desktop &amp; AI/ML`;
                     res = isVi
                         ? `• <span class="term-highlight">Local Vietnamese AI</span> — STT/LLM+RAG/TTS tối ưu ONNX INT8
 • <span class="term-highlight">HealthFlow (Flutter)</span> — Sức khỏe &amp; Calisthenics (Offline-First, 3★)
-• <span class="term-highlight">LongSpend (Flutter)</span> — Quản lý chi tiêu cá nhân Riverpod 3 + SQLite
 • <span class="term-highlight">ViSign2Voice</span> — Dịch Ngôn ngữ Ký hiệu Việt Nam (MediaPipe)
 • <span class="term-highlight">SkyGateHub</span> — Spring Boot &amp; TCP Socket quản lý Resort
 • <span class="term-highlight">CinéVerse</span> — Hệ thống đặt vé rạp phim ASP.NET MVC 5 + VNPay
-→ Xem đầy đủ 7 dự án chính &amp; 4 dự án Dev Lab bên dưới!`
+• <span class="term-highlight">LongSpend (Dev Lab)</span> — Ứng dụng quản lý chi tiêu Flutter cá nhân
+→ Xem đầy đủ 6 dự án chính &amp; 5 sản phẩm cá nhân bên dưới!`
                         : `• <span class="term-highlight">Local Vietnamese AI</span> — ONNX INT8 STT/LLM+RAG/TTS pipeline
 • <span class="term-highlight">HealthFlow (Flutter)</span> — Health &amp; Calisthenics App (Offline-First, 3★)
-• <span class="term-highlight">LongSpend (Flutter)</span> — Offline-first Personal Finance (Riverpod 3)
 • <span class="term-highlight">ViSign2Voice</span> — Vietnamese Sign Language to Text &amp; Speech
 • <span class="term-highlight">SkyGateHub</span> — Java Spring Boot &amp; TCP Socket Resort System
 • <span class="term-highlight">CinéVerse</span> — ASP.NET MVC 5 Cinema Booking &amp; POS System
-→ Explore all 7 flagship projects &amp; 4 Dev Lab builds below!`;
+• <span class="term-highlight">LongSpend (Dev Lab)</span> — Offline-first Flutter personal finance app
+→ Explore all 6 flagship projects &amp; 5 personal builds below!`;
                     break;
 
                 case 'awards':
