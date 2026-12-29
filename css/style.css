@@ -362,6 +362,18 @@ button {
     transform: translateY(-3px);
 }
 
+.btn-zalo {
+    background: linear-gradient(135deg, #0084ff, #0068ff);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 104, 255, 0.22);
+}
+
+.btn-zalo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(0, 104, 255, 0.34);
+    color: #ffffff;
+}
+
 /* ==================== HEADER & NAVIGATION ==================== */
 .site-header {
     position: fixed;
@@ -2515,6 +2527,11 @@ button {
     color: var(--accent-emerald);
 }
 
+.service-status-badge.free {
+    background: rgba(79, 70, 229, 0.12);
+    color: var(--accent-secondary);
+}
+
 .service-status-badge.quote {
     background: rgba(217, 119, 6, 0.12);
     color: var(--accent-amber);
@@ -2523,6 +2540,33 @@ button {
 .service-status-badge.paused {
     background: rgba(225, 29, 72, 0.1);
     color: var(--accent-rose);
+}
+
+.services-expand-wrap {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+}
+
+.services-expand-wrap[hidden] {
+    display: none;
+}
+
+.modal-or-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin: 2px 0;
+}
+
+.modal-or-divider::before,
+.modal-or-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border-subtle);
 }
 
 .service-card h3 {

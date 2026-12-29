@@ -19,6 +19,8 @@
         achievementGridMode: false,
         courseFilter: 'all',
         courseSort: 'score',
+        serviceFilter: 'all',
+        servicesExpanded: false,
         portraitIndex: 0,
         lightboxIndex: 0,
         visibleAchievements: [],
@@ -106,6 +108,7 @@
         renderAchievements();
         renderScholarships();
         renderCourses();
+        populateServiceSelect();
         renderServices();
         initSpotlightCards();
 
@@ -582,16 +585,79 @@
         }).join('');
     }
 
+    function populateServiceSelect() {
+        const select = document.getElementById('cfService');
+        if (!select) return;
+
+        const currentVal = select.value;
+        const isVi = state.lang === 'vi';
+        const baseOptions = [
+            { value: 'Liên hệ chung', label: isVi ? 'Liên hệ chung' : 'General Inquiry' },
+            { value: 'Tuyển dụng / Thực tập SWE - AI', label: isVi ? 'Tuyển dụng / Thực tập SWE - AI' : 'SWE / AI-ML Internship & Hiring' },
+            { value: 'Hợp tác dự án / Nghiên cứu', label: isVi ? 'Hợp tác dự án / Nghiên cứu' : 'Project / Research Collaboration' }
+        ];
+
+        const serviceOptions = [];
+        DATA.services.forEach((s) => {
+            serviceOptions.push({
+                value: s.serviceValue,
+                label: `${s.title[state.lang]} (${s.price[state.lang]})`
+            });
+            if (s.trialValue) {
+                serviceOptions.push({
+                    value: s.trialValue,
+                    label: isVi ? `${s.title.vi} — Học thử miễn phí` : `${s.title.en} — Free Trial`
+                });
+            }
+        });
+
+        select.innerHTML = [...baseOptions, ...serviceOptions]
+            .map((opt) => `<option value="${esc(opt.value)}">${esc(opt.label)}</option>`)
+            .join('');
+
+        if (currentVal && Array.from(select.options).some((o) => o.value === currentVal)) {
+            select.value = currentVal;
+        }
+    }
+
     function renderServices() {
         const grid = document.getElementById('servicesGrid');
+        const expandWrap = document.getElementById('servicesExpandWrap');
+        const expandLabel = document.getElementById('servicesExpandLabel');
+        const expandIcon = document.getElementById('servicesExpandIcon');
         if (!grid) return;
 
-        grid.innerHTML = DATA.services.map((s) => `
-            <article class="service-card spotlight-card ${s.status === 'paused' ? 'paused' : ''}">
+        const filtered = state.serviceFilter === 'all'
+            ? DATA.services
+            : DATA.services.filter((s) => s.category === state.serviceFilter);
+
+        const initialLimit = 6;
+        const shouldCollapse = state.serviceFilter === 'all' && !state.servicesExpanded && filtered.length > initialLimit;
+        const displayed = shouldCollapse ? filtered.slice(0, initialLimit) : filtered;
+
+        if (expandWrap) {
+            expandWrap.hidden = !(state.serviceFilter === 'all' && filtered.length > initialLimit);
+        }
+        if (expandLabel) {
+            expandLabel.textContent = state.servicesExpanded ? t('services.showLess') : t('services.showMore');
+        }
+        if (expandIcon) {
+            expandIcon.className = state.servicesExpanded ? 'fas fa-chevron-up' : 'fas fa-chevron-down';
+        }
+
+        const statusIcons = {
+            active: 'fa-circle-check',
+            free: 'fa-gift',
+            quote: 'fa-bolt',
+            paused: 'fa-pause-circle'
+        };
+
+        grid.innerHTML = displayed.map((s, idx) => `
+            <article class="service-card spotlight-card card-enter ${s.status === 'paused' ? 'paused' : ''}" style="animation-delay: ${Math.min(idx, 6) * 45}ms;">
                 <div class="service-card-head">
                     <div class="service-icon-box"><i class="${s.icon}"></i></div>
                     <span class="service-status-badge ${s.status}">
-                        <i class="fas ${s.status === 'active' ? 'fa-circle-check' : s.status === 'quote' ? 'fa-bolt' : 'fa-pause-circle'}"></i>
+                        <i class="fas ${statusIcons[s.status] || 'fa-circle-check'}"></i>
                         ${esc(s.statusLabel[state.lang])}
                     </span>
                 </div>
@@ -727,18 +793,18 @@ Focus  : Full-Stack, Flutter Mobile, .NET Desktop &amp; AI/ML`;
                     res = isVi
                         ? `• <span class="term-highlight">Local Vietnamese AI</span> — STT/LLM+RAG/TTS tối ưu ONNX INT8
 • <span class="term-highlight">HealthFlow (Flutter)</span> — Sức khỏe &amp; Calisthenics (Offline-First, 3★)
-• <span class="term-highlight">HUIT GPA Calculator</span> — Web live trên Vercel cho SV HUIT
+• <span class="term-highlight">LongSpend (Flutter)</span> — Quản lý chi tiêu cá nhân Riverpod 3 + SQLite
 • <span class="term-highlight">ViSign2Voice</span> — Dịch Ngôn ngữ Ký hiệu Việt Nam (MediaPipe)
 • <span class="term-highlight">SkyGateHub</span> — Spring Boot &amp; TCP Socket quản lý Resort
-• <span class="term-highlight">DevHUD (.NET 8)</span> — Cyberpunk HUD Scratchpad &amp; Task Runner
-→ Xem đầy đủ 10 dự án tại mục Phòng trưng bày bên dưới!`
+• <span class="term-highlight">CinéVerse</span> — Hệ thống đặt vé rạp phim ASP.NET MVC 5 + VNPay
+→ Xem đầy đủ 7 dự án chính &amp; 4 dự án Dev Lab bên dưới!`
                         : `• <span class="term-highlight">Local Vietnamese AI</span> — ONNX INT8 STT/LLM+RAG/TTS pipeline
 • <span class="term-highlight">HealthFlow (Flutter)</span> — Health &amp; Calisthenics App (Offline-First, 3★)
-• <span class="term-highlight">HUIT GPA Calculator</span> — Live Vercel tool for HUIT students
+• <span class="term-highlight">LongSpend (Flutter)</span> — Offline-first Personal Finance (Riverpod 3)
 • <span class="term-highlight">ViSign2Voice</span> — Vietnamese Sign Language to Text &amp; Speech
 • <span class="term-highlight">SkyGateHub</span> — Java Spring Boot &amp; TCP Socket Resort System
-• <span class="term-highlight">DevHUD (.NET 8)</span> — Cyberpunk WPF HUD Scratchpad &amp; Runner
-→ Explore all 10 projects in the Interactive Studio below!`;
+• <span class="term-highlight">CinéVerse</span> — ASP.NET MVC 5 Cinema Booking &amp; POS System
+→ Explore all 7 flagship projects &amp; 4 Dev Lab builds below!`;
                     break;
 
                 case 'awards':
@@ -1055,50 +1121,69 @@ Location : Tan Phu District, Ho Chi Minh City`;
         });
     }
 
-    /* ==================== SMART CONTACT FORM ==================== */
+    /* ==================== SMART CONTACT FORM (GMAIL + ZALO) ==================== */
     function initContactForm() {
         const form = document.getElementById('contactForm');
         const submitBtn = document.getElementById('contactSubmitBtn');
+        const zaloBtn = document.getElementById('contactZaloBtn');
         if (!form) return;
+
+        zaloBtn?.addEventListener('click', () => {
+            const name = document.getElementById('cfName')?.value.trim() || '';
+            const service = document.getElementById('cfService')?.value || 'Liên hệ chung';
+            const message = document.getElementById('cfMessage')?.value.trim() || '';
+            const draft = [
+                `Chào Phi Long${name ? `, mình là ${name}` : ''}.`,
+                `Mình quan tâm: ${service}.`,
+                message ? `Nội dung: ${message}` : ''
+            ].filter(Boolean).join(' ');
+
+            if (navigator.clipboard?.writeText) {
+                navigator.clipboard.writeText(draft).catch(() => {});
+            }
+            showToast(t('toasts.zaloOpened'), 'fas fa-comment-dots');
+            window.open('https://zalo.me/0357534303', '_blank', 'noopener');
+        });
 
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
             const formData = new FormData(form);
-            const accessKey = formData.get('access_key');
-            const name = formData.get('name');
-            const contact = formData.get('contact');
-            const service = formData.get('service');
-            const message = formData.get('message');
-
-            if (!accessKey || accessKey === 'YOUR_ACCESS_KEY_HERE') {
-                const subject = encodeURIComponent(`[Portfolio] ${service} — ${name}`);
-                const body = encodeURIComponent(
-                    `Họ tên: ${name}\nLiên hệ: ${contact}\nChủ đề/Dịch vụ: ${service}\n\nLời nhắn:\n${message}`
-                );
-                window.location.href = `mailto:hoanglong150906@gmail.com?subject=${subject}&body=${body}`;
-                showToast(t('toasts.formMailto'), 'fas fa-envelope-open-text');
-                form.reset();
-                closeModal('contactModal');
-                return;
-            }
+            const name = (formData.get('name') || '').toString().trim();
+            const contact = (formData.get('contact') || '').toString().trim();
+            const service = (formData.get('service') || 'Liên hệ chung').toString();
+            const message = (formData.get('message') || '').toString().trim();
+            const honey = (formData.get('_honey') || '').toString();
+            if (honey) return;
 
             if (submitBtn) submitBtn.disabled = true;
             try {
                 const res = await fetch(form.action, {
                     method: 'POST',
-                    body: formData,
-                    headers: { Accept: 'application/json' }
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Accept: 'application/json'
+                    },
+                    body: JSON.stringify({
+                        _subject: `[Portfolio] ${service} — ${name}`,
+                        _template: 'table',
+                        _captcha: 'false',
+                        'Họ và tên': name,
+                        'Liên hệ (SĐT/Email)': contact,
+                        'Dịch vụ / Chủ đề': service,
+                        'Lời nhắn': message
+                    })
                 });
-                if (res.ok) {
+                const data = await res.json().catch(() => ({}));
+                if (res.ok && (data.success === 'true' || data.success === true || res.status === 200)) {
                     showToast(t('toasts.formSent'), 'fas fa-check-circle');
                     form.reset();
                     closeModal('contactModal');
                 } else {
-                    throw new Error('Request failed');
+                    throw new Error('FormSubmit unavailable');
                 }
             } catch {
                 const subject = encodeURIComponent(`[Portfolio] ${service} — ${name}`);
-                const body = encodeURIComponent(`Họ tên: ${name}\nLiên hệ: ${contact}\nDịch vụ: ${service}\n\n${message}`);
+                const body = encodeURIComponent(`Họ tên: ${name}\nLiên hệ: ${contact}\nDịch vụ: ${service}\n\nLời nhắn:\n${message}`);
                 window.location.href = `mailto:hoanglong150906@gmail.com?subject=${subject}&body=${body}`;
                 showToast(t('toasts.formMailto'), 'fas fa-envelope-open-text');
             } finally {
@@ -1221,6 +1306,23 @@ Location : Tan Phu District, Ho Chi Minh City`;
                 state.courseFilter = btn.getAttribute('data-course-filter');
                 renderCourses();
             });
+        });
+
+        // Service filters & expand toggle
+        document.querySelectorAll('#serviceFilters .filter-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#serviceFilters .filter-btn').forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+                state.serviceFilter = btn.getAttribute('data-service-filter');
+                renderServices();
+                initSpotlightCards();
+            });
+        });
+
+        document.getElementById('servicesExpandBtn')?.addEventListener('click', () => {
+            state.servicesExpanded = !state.servicesExpanded;
+            renderServices();
+            initSpotlightCards();
         });
 
         // Lightbox arrows

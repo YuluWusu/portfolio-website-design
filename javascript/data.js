@@ -68,8 +68,8 @@ window.PORTFOLIO_DATA = {
             projects: {
                 eyebrow: 'DỰ ÁN TIÊU BIỂU & GITHUB',
                 title: 'Phòng trưng bày <span class="gradient-text">Sản phẩm &amp; Nghiên cứu</span>',
-                subtitle: '6 dự án trọng tâm về AI, Mobile và Web Full-Stack. Chọn từng dự án bên trái để xem chi tiết kiến trúc và mã nguồn GitHub.',
-                filterAll: 'Tất cả (6)',
+                subtitle: '7 dự án trọng tâm về AI, Mobile Flutter và Web Full-Stack. Chọn từng dự án bên trái để xem chi tiết kiến trúc và mã nguồn GitHub.',
+                filterAll: 'Tất cả (7)',
                 filterAi: 'AI & Nghiên cứu',
                 filterWeb: 'Web Full-Stack',
                 filterApp: 'Mobile App',
@@ -108,8 +108,8 @@ window.PORTFOLIO_DATA = {
                 gpaFocus: 'Trọng tâm: Cấu trúc dữ liệu, OOP, CSDL &amp; Deep Learning',
                 scholarshipsTitle: 'Học bổng & Danh hiệu',
                 coursesTitle: 'Bảng điểm Môn Chuyên ngành',
-                coursesSub: '16 học phần cốt lõi ngành Công nghệ Thông tin',
-                filterAll: 'Tất cả (16)',
+                coursesSub: '18 học phần cốt lõi ngành Công nghệ Thông tin',
+                filterAll: 'Tất cả (18)',
                 filterTop: '9.5+',
                 filterMajor: 'Chuyên ngành',
                 filterCore: 'Nền tảng',
@@ -119,7 +119,15 @@ window.PORTFOLIO_DATA = {
             services: {
                 eyebrow: 'DỊCH VỤ & ĐỒNG HÀNH',
                 title: 'Hợp tác & <span class="gradient-text">Hỗ trợ Chuyên môn</span>',
-                subtitle: 'Ngoài nghiên cứu và phát triển phần mềm, mình nhận kèm 1-1 CNTT, tiếng Anh, huấn luyện Calisthenics và hỗ trợ kỹ thuật theo nhu cầu.'
+                subtitle: 'Đa dạng hình thức hỗ trợ từ gia sư từng môn CNTT, cố vấn miễn phí, phát triển phần mềm, huấn luyện Calisthenics đến truyền thông & kỹ thuật máy tính.',
+                filterAll: 'Tất cả (19)',
+                filterTutor: 'Gia sư & Ôn thi',
+                filterMentor: 'Cố vấn & Free',
+                filterDev: 'Lập trình & Web',
+                filterFitness: 'Calisthenics',
+                filterMediaPc: 'Media & Máy tính',
+                showMore: 'Xem tất cả 19 dịch vụ',
+                showLess: 'Thu gọn danh sách'
             },
             contact: {
                 eyebrow: 'KẾT NỐI',
@@ -145,20 +153,23 @@ window.PORTFOLIO_DATA = {
             contactModal: {
                 eyebrow: 'LIÊN HỆ & ĐĂNG KÝ',
                 title: 'Gửi lời nhắn cho Phi Long',
-                subtitle: 'Mình thường phản hồi trong vòng 24 giờ qua Email hoặc Zalo/SĐT.',
+                subtitle: 'Tin nhắn được gửi thẳng về Gmail hoanglong150906@gmail.com hoặc bạn có thể nhắn Zalo ngay bên dưới.',
                 nameLabel: 'Họ và tên *',
                 phoneLabel: 'Số điện thoại / Email *',
                 topicLabel: 'Chủ đề / Dịch vụ quan tâm',
                 messageLabel: 'Lời nhắn chi tiết *',
-                submit: 'Gửi thông tin'
+                submit: 'Gửi về Gmail của Long',
+                zaloBtn: 'Nhắn Zalo trực tiếp (0357 534 303)',
+                orDivider: 'hoặc trao đổi nhanh qua'
             },
             toasts: {
                 copied: 'Đã sao chép:',
                 themeDark: 'Đã chuyển sang giao diện Tối (Signature)',
                 themeLight: 'Đã chuyển sang giao diện Sáng',
                 langSwitched: 'Đã chuyển sang Tiếng Việt',
-                formSent: 'Đã gửi lời nhắn thành công! Mình sẽ sớm phản hồi.',
-                formMailto: 'Đang mở ứng dụng Email với nội dung đã soạn sẵn!'
+                formSent: 'Đã gửi thành công về Gmail của Phi Long! Mình sẽ sớm phản hồi.',
+                formMailto: 'Đang mở ứng dụng Email với nội dung đã soạn sẵn!',
+                zaloOpened: 'Đã copy nội dung và mở Zalo của Phi Long!'
             },
             typingRoles: [
                 'Software Engineer & AI/ML Researcher',
@@ -230,8 +241,8 @@ window.PORTFOLIO_DATA = {
             projects: {
                 eyebrow: 'FEATURED & GITHUB PROJECTS',
                 title: 'Interactive <span class="gradient-text">Project Studio</span>',
-                subtitle: '6 flagship projects across AI research, Flutter mobile, and full-stack web. Select any project on the left to inspect its architecture.',
-                filterAll: 'All (6)',
+                subtitle: '7 flagship projects across AI research, Flutter mobile, and full-stack web. Select any project on the left to inspect its architecture.',
+                filterAll: 'All (7)',
                 filterAi: 'AI & Research',
                 filterWeb: 'Web Full-Stack',
                 filterApp: 'Mobile App',
@@ -270,8 +281,8 @@ window.PORTFOLIO_DATA = {
                 gpaFocus: 'Focus: Data Structures &amp; Algorithms, OOP, Databases &amp; Deep Learning',
                 scholarshipsTitle: 'Scholarships & Honors',
                 coursesTitle: 'Core CS Coursework',
-                coursesSub: '16 selected Information Technology subjects',
-                filterAll: 'All (16)',
+                coursesSub: '18 selected Information Technology subjects',
+                filterAll: 'All (18)',
                 filterTop: '9.5+',
                 filterMajor: 'Software & AI',
                 filterCore: 'Foundations',
@@ -281,7 +292,15 @@ window.PORTFOLIO_DATA = {
             services: {
                 eyebrow: 'SERVICES & MENTORING',
                 title: 'Collaboration &amp; <span class="gradient-text">Services</span>',
-                subtitle: 'Alongside software engineering and AI research, I offer 1-on-1 IT/English tutoring, Calisthenics coaching, and technical support.'
+                subtitle: 'Subject-based CS tutoring, free academic/CV mentoring, web & tool development, Calisthenics coaching, media editing, and PC services.',
+                filterAll: 'All (19)',
+                filterTutor: 'Tutoring',
+                filterMentor: 'Mentoring & Free',
+                filterDev: 'Dev & Web',
+                filterFitness: 'Calisthenics',
+                filterMediaPc: 'Media & PC',
+                showMore: 'Show all 19 services',
+                showLess: 'Show fewer'
             },
             contact: {
                 eyebrow: 'GET IN TOUCH',
@@ -307,20 +326,23 @@ window.PORTFOLIO_DATA = {
             contactModal: {
                 eyebrow: 'CONTACT & BOOKING',
                 title: 'Send a message to Phi Long',
-                subtitle: 'I typically respond within 24 hours via Email or Phone/Zalo.',
+                subtitle: 'Messages are sent straight to hoanglong150906@gmail.com, or chat directly via Zalo below.',
                 nameLabel: 'Full Name *',
                 phoneLabel: 'Phone or Email *',
                 topicLabel: 'Topic / Service',
                 messageLabel: 'Message *',
-                submit: 'Send Message'
+                submit: 'Send to Gmail',
+                zaloBtn: 'Chat on Zalo (0357 534 303)',
+                orDivider: 'or reach out directly via'
             },
             toasts: {
                 copied: 'Copied to clipboard:',
                 themeDark: 'Switched to Dark Mode (Signature)',
                 themeLight: 'Switched to Light Mode',
                 langSwitched: 'Switched to English',
-                formSent: 'Message sent successfully! I will get back to you soon.',
-                formMailto: 'Opening your email app with the pre-filled message!'
+                formSent: 'Sent straight to Phi Long\'s Gmail! I will reply soon.',
+                formMailto: 'Opening your email app with the pre-filled message!',
+                zaloOpened: 'Details copied — opening Phi Long\'s Zalo!'
             },
             typingRoles: [
                 'Software Engineer & AI/ML Researcher',
@@ -435,6 +457,46 @@ window.PORTFOLIO_DATA = {
                 ]
             },
             github: 'https://github.com/YuluWusu/HealthFlow',
+            demo: null
+        },
+        {
+            id: 'longspend-flutter',
+            featured: true,
+            category: 'app',
+            badgeType: 'default',
+            stars: 1,
+            badge: {
+                vi: 'Flutter · Riverpod 3 · Offline-First',
+                en: 'Flutter · Riverpod 3 · Offline-First'
+            },
+            period: 'Dec 2026',
+            title: {
+                vi: 'LongSpend — Ứng dụng Quản lý Chi tiêu Cá nhân Offline-First',
+                en: 'LongSpend — Offline-First Personal Finance App'
+            },
+            role: {
+                vi: 'Tác giả & Mobile Engineer',
+                en: 'Creator & Solo Mobile Engineer'
+            },
+            summary: {
+                vi: 'Ứng dụng di động quản lý tài chính cá nhân chạy hoàn toàn ngoại tuyến bằng Flutter, Riverpod 3, Material 3 và SQLite, sử dụng số nguyên VND để đảm bảo độ chính xác tuyệt đối.',
+                en: 'Fully offline personal finance mobile app built with Flutter, Riverpod 3, Material 3, and SQLite using exact integer VND arithmetic for zero rounding errors.'
+            },
+            metrics: ['Integer VND Math', 'Multi-Wallet & Transfers', '30-Day Runway Forecast'],
+            tech: ['Flutter', 'Dart', 'Riverpod 3', 'Material 3', 'SQLite (sqflite)'],
+            bullets: {
+                vi: [
+                    'Xây dựng kiến trúc offline-first 100% với Flutter, Riverpod 3 và SQLite; toàn bộ phép tính tiền tệ dùng số nguyên VND tránh sai số dấu phẩy động.',
+                    'Hỗ trợ quản lý đa ví linh hoạt, chuyển tiền nội bộ tách biệt khỏi thu/chi thực tế và theo dõi khoản Tạm ứng / Hoàn trả giữa các ví.',
+                    'Dashboard trực quan với biểu đồ 7 ngày, Top 3 danh mục chi, dự báo số ngày đủ dùng dựa trên mức chi 30 ngày gần nhất, cảnh báo ngân sách 80%/100% và chi tiêu định kỳ có nhắc nhở cục bộ.'
+                ],
+                en: [
+                    'Engineered a 100% offline-first mobile architecture with Flutter, Riverpod 3, and SQLite using exact integer VND math to prevent floating-point drift.',
+                    'Implemented flexible multi-wallet management, internal transfers isolated from income/expense stats, and inter-wallet Advance / Repayment tracking.',
+                    'Built an actionable Dashboard with 7-day charts, Top 3 categories, 30-day cash runway forecasting, 80%/100% budget alerts, quick denomination chips, and recurring expense reminders.'
+                ]
+            },
+            github: 'https://github.com/YuluWusu/LongSpend',
             demo: null
         },
         {
@@ -940,107 +1002,324 @@ window.PORTFOLIO_DATA = {
         { name: { vi: 'Thực hành Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms Lab' }, score: 10.0, group: 'core' },
         { name: { vi: 'Lập trình Hướng đối tượng (OOP)', en: 'Object-Oriented Programming' }, score: 9.8, group: 'core' },
         { name: { vi: 'Thực hành Lập trình Hướng đối tượng', en: 'Object-Oriented Programming Lab' }, score: 9.8, group: 'core' },
+        { name: { vi: 'Lập trình Web', en: 'Web Programming' }, score: 9.6, group: 'major' },
         { name: { vi: 'Anh văn Chuyên ngành', en: 'English for Information Technology' }, score: 9.6, group: 'major' },
         { name: { vi: 'Cấu trúc Dữ liệu & Giải thuật', en: 'Data Structures & Algorithms' }, score: 9.5, group: 'core' },
-        { name: { vi: 'Thực hành Phân tích Thiết kế HTTT', en: 'IS Analysis & Design Lab' }, score: 9.5, group: 'major' },
-        { name: { vi: 'Lập trình Web', en: 'Web Programming' }, score: 9.4, group: 'major' },
+        { name: { vi: 'Phát triển Ứng dụng Di động', en: 'Mobile Application Development' }, score: 9.4, group: 'major' },
         { name: { vi: 'Học máy', en: 'Machine Learning' }, score: 9.3, group: 'major' },
         { name: { vi: 'Thực hành Nhập môn Lập trình', en: 'Intro to Programming Lab' }, score: 9.3, group: 'core' },
         { name: { vi: 'Nhập môn Lập trình', en: 'Introduction to Programming' }, score: 9.2, group: 'core' },
         { name: { vi: 'Cơ sở Dữ liệu', en: 'Database Systems' }, score: 9.2, group: 'core' },
         { name: { vi: 'Công nghệ Java', en: 'Java Technology' }, score: 8.9, group: 'major' },
+        { name: { vi: 'Thực hành Phân tích Thiết kế HTTT', en: 'IS Analysis & Design Lab' }, score: 8.9, group: 'major' },
+        { name: { vi: 'Thực hành Học máy', en: 'Machine Learning Lab' }, score: 8.8, group: 'major' },
         { name: { vi: 'Mạng Máy tính', en: 'Computer Networks' }, score: 8.1, group: 'core' },
         { name: { vi: 'Kiến trúc Máy tính', en: 'Computer Architecture' }, score: 7.9, group: 'core' }
     ],
 
     services: [
+        /* --- NHÓM 1: GIA SƯ & ÔN THI --- */
         {
-            icon: 'fas fa-graduation-cap',
+            category: 'tutor',
+            icon: 'fas fa-terminal',
             status: 'active',
             statusLabel: { vi: 'Đang nhận', en: 'Available' },
-            title: { vi: 'Gia Sư CNTT & Cải Thiện GPA', en: 'CS / IT Tutoring & GPA Coaching' },
+            title: { vi: 'Gia sư C/C++ & Nhập môn Lập trình', en: 'C/C++ & Intro to Programming Tutoring' },
             desc: {
-                vi: 'Kèm 1-1 môn chuyên ngành CNTT (C/C++, OOP, DSA, CSDL), hướng dẫn tư duy giải bài và xây lộ trình kéo GPA hiệu quả.',
-                en: '1-on-1 mentoring in core CS subjects (C/C++, OOP, DSA, Databases) with structured problem-solving strategies to boost GPA.'
+                vi: 'Kèm 1-1 cho người mới bắt đầu: nắm chắc vòng lặp, hàm, mảng, con trỏ, struct và xây dựng tư duy giải bài cơ bản.',
+                en: '1-on-1 fundamentals coaching covering loops, functions, arrays, pointers, structs, and problem-solving habits.'
             },
-            tags: ['C / C++', 'DSA & OOP', 'SQL', 'GPA 3.76+'],
-            price: { vi: '80k – 150k / buổi', en: '80k – 150k VND / session' },
-            serviceValue: 'Gia Sư CNTT & Cải Thiện GPA',
+            tags: ['C / C++', 'Tư duy lập trình', 'Cơ bản → Khá'],
+            price: { vi: '80k / buổi', en: '80k VND / session' },
+            serviceValue: 'Gia sư C/C++ & Nhập môn Lập trình',
             primaryBtn: { vi: 'Đăng ký học', en: 'Book Session' },
             secondaryBtn: { vi: 'Tư vấn miễn phí', en: 'Free Consult' }
         },
         {
+            category: 'tutor',
+            icon: 'fas fa-project-diagram',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Available' },
+            title: { vi: 'Gia sư Cấu trúc Dữ liệu & Giải thuật (DSA)', en: 'Data Structures & Algorithms Tutoring' },
+            desc: {
+                vi: 'Hướng dẫn chuyên sâu danh sách liên kết, ngăn xếp, hàng đợi, cây, đồ thị và kỹ thuật tối ưu thuật toán cho môn học & thi đấu.',
+                en: 'In-depth coaching on linked lists, stacks/queues, trees, graphs, and algorithmic optimization for exams and contests.'
+            },
+            tags: ['DSA', 'C++', 'Thực hành 10/10'],
+            price: { vi: '110k / buổi', en: '110k VND / session' },
+            serviceValue: 'Gia sư Cấu trúc Dữ liệu & Giải thuật (DSA)',
+            primaryBtn: { vi: 'Đăng ký học', en: 'Book Session' },
+            secondaryBtn: { vi: 'Tư vấn miễn phí', en: 'Free Consult' }
+        },
+        {
+            category: 'tutor',
+            icon: 'fas fa-cubes',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Available' },
+            title: { vi: 'Gia sư Lập trình Hướng đối tượng (OOP)', en: 'Object-Oriented Programming (OOP) Tutoring' },
+            desc: {
+                vi: 'Kèm OOP trên C++, C# hoặc Java: hiểu bản chất đóng gói, kế thừa, đa hình, trừu tượng và cách tổ chức lớp gọn sạch.',
+                en: 'OOP coaching in C++, C#, or Java focusing on encapsulation, inheritance, polymorphism, and clean class design.'
+            },
+            tags: ['C++ / C# / Java', 'OOP 9.8/10', 'Thực chiến'],
+            price: { vi: '100k / buổi', en: '100k VND / session' },
+            serviceValue: 'Gia sư Lập trình Hướng đối tượng (OOP)',
+            primaryBtn: { vi: 'Đăng ký học', en: 'Book Session' },
+            secondaryBtn: { vi: 'Tư vấn miễn phí', en: 'Free Consult' }
+        },
+        {
+            category: 'tutor',
+            icon: 'fas fa-database',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Available' },
+            title: { vi: 'Gia sư Cơ sở Dữ liệu & SQL', en: 'Database Systems & SQL Tutoring' },
+            desc: {
+                vi: 'Thiết kế ERD chuẩn hóa 3NF, viết truy vấn SQL thuần thục (JOIN, Subquery, Trigger, Procedure) trên SQL Server và MySQL.',
+                en: '3NF ERD design and hands-on SQL querying (JOINs, Subqueries, Triggers, Procedures) on SQL Server & MySQL.'
+            },
+            tags: ['SQL Server', 'MySQL', 'ERD 3NF', 'Thực hành 10/10'],
+            price: { vi: '90k / buổi', en: '90k VND / session' },
+            serviceValue: 'Gia sư Cơ sở Dữ liệu & SQL',
+            primaryBtn: { vi: 'Đăng ký học', en: 'Book Session' },
+            secondaryBtn: { vi: 'Tư vấn miễn phí', en: 'Free Consult' }
+        },
+        {
+            category: 'tutor',
+            icon: 'fas fa-globe',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Available' },
+            title: { vi: 'Gia sư Lập trình Web & Java / .NET', en: 'Web, Java & .NET Tutoring' },
+            desc: {
+                vi: 'Đồng hành các môn Thiết kế Web, Lập trình Web (ASP.NET MVC), Công nghệ Java (Spring Boot) và kiến trúc 3 tầng thực tế.',
+                en: 'Guided mentoring for Web Design, ASP.NET MVC, Java Spring Boot, and layered backend-frontend projects.'
+            },
+            tags: ['HTML/CSS/JS', 'ASP.NET MVC', 'Java Spring'],
+            price: { vi: '120k / buổi', en: '120k VND / session' },
+            serviceValue: 'Gia sư Lập trình Web & Java / .NET',
+            primaryBtn: { vi: 'Đăng ký học', en: 'Book Session' },
+            secondaryBtn: { vi: 'Tư vấn miễn phí', en: 'Free Consult' }
+        },
+        {
+            category: 'tutor',
             icon: 'fas fa-language',
             status: 'active',
             statusLabel: { vi: 'Còn slot', en: 'Open Slots' },
-            title: { vi: 'Gia Sư Tiếng Anh', en: 'English Tutoring' },
+            title: { vi: 'Gia sư Tiếng Anh Giao tiếp & TOEIC', en: 'English & TOEIC Tutoring' },
             desc: {
-                vi: 'Hỗ trợ tiếng Anh từ mất gốc đến giao tiếp tự tin, củng cố ngữ pháp, phát âm và chiến lược đạt mục tiêu TOEIC.',
-                en: 'Foundational to confident conversational English, grammar mastery, pronunciation coaching, and TOEIC preparation.'
+                vi: 'Hỗ trợ tiếng Anh từ mất gốc đến giao tiếp tự tin, củng cố ngữ pháp, phát âm và chiến lược luyện thi TOEIC.',
+                en: 'Foundational to confident English, grammar, pronunciation, and structured TOEIC exam strategies.'
             },
-            tags: ['Giao tiếp', 'Ngữ pháp', 'Phát âm', 'TOEIC 850+'],
+            tags: ['Giao tiếp', 'Ngữ pháp', 'TOEIC 850+'],
             price: { vi: '80k / giờ', en: '80k VND / hour' },
-            serviceValue: 'Gia Sư Tiếng Anh',
-            trialValue: 'Gia Sư Tiếng Anh (Học thử)',
+            serviceValue: 'Gia sư Tiếng Anh Giao tiếp & TOEIC',
+            trialValue: 'Gia sư Tiếng Anh (Học thử miễn phí)',
             primaryBtn: { vi: 'Đăng ký học', en: 'Enroll Now' },
             secondaryBtn: { vi: 'Học thử miễn phí', en: 'Free Trial' }
         },
         {
+            category: 'tutor',
+            icon: 'fas fa-bolt',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Available' },
+            title: { vi: 'Ôn thi Cấp tốc CNTT (Giữa kỳ / Cuối kỳ)', en: 'Exam Crash Course (CS Subjects)' },
+            desc: {
+                vi: 'Hệ thống hóa trọng tâm môn học trong thời gian ngắn, luyện đề thực hành & lý thuyết giúp gỡ hổng kiến thức kịp kỳ thi.',
+                en: 'Focused exam prep covering core concepts, past paper drills, and targeted gap-fixing before midterms/finals.'
+            },
+            tags: ['Ôn trọng tâm', 'Luyện đề', '1-1 hoặc nhóm nhỏ'],
+            price: { vi: '100k – 200k / buổi', en: '100k – 200k VND / session' },
+            serviceValue: 'Ôn thi Cấp tốc CNTT',
+            primaryBtn: { vi: 'Đặt lịch ôn thi', en: 'Book Crash Prep' }
+        },
+
+        /* --- NHÓM 2: CỐ VẤN & REVIEW (FREE + GIÁ MỀM) --- */
+        {
+            category: 'mentor',
+            icon: 'fas fa-microscope',
+            status: 'free',
+            statusLabel: { vi: 'Miễn phí', en: 'Free' },
+            title: { vi: 'Cố vấn Nghiên cứu Khoa học (NCKH) Sinh viên', en: 'Student Scientific Research Advisory' },
+            desc: {
+                vi: 'Chia sẻ kinh nghiệm chọn hướng đề tài AI/CNTT, cách đọc paper, thiết kế thực nghiệm, trình bày báo cáo và chuẩn bị phản biện.',
+                en: 'Free guidance on selecting CS/AI research topics, reading papers, structuring experiments, and defense prep.'
+            },
+            tags: ['NCKH Sinh viên', 'AI / CNTT', 'Chia sẻ cộng đồng'],
+            price: { vi: 'Miễn phí (0đ)', en: 'Free (0 VND)' },
+            serviceValue: 'Cố vấn Nghiên cứu Khoa học (Miễn phí)',
+            primaryBtn: { vi: 'Đặt lịch trao đổi', en: 'Book Free Chat' }
+        },
+        {
+            category: 'mentor',
+            icon: 'fas fa-file-alt',
+            status: 'free',
+            statusLabel: { vi: 'Miễn phí', en: 'Free' },
+            title: { vi: 'Review CV Kỹ thuật & Tư vấn Portfolio IT', en: 'Tech CV & Portfolio Review' },
+            desc: {
+                vi: 'Góp ý bố cục CV sinh viên IT gọn gàng, cách diễn đạt dự án có số liệu rõ ràng và định hướng xây dựng GitHub/Portfolio cá nhân.',
+                en: 'Free feedback on IT student resumes, project impact bullet points, and GitHub/Portfolio presentation.'
+            },
+            tags: ['CV Sinh viên IT', 'GitHub / Portfolio', 'Miễn phí'],
+            price: { vi: 'Miễn phí (0đ)', en: 'Free (0 VND)' },
+            serviceValue: 'Review CV & Tư vấn Portfolio (Miễn phí)',
+            primaryBtn: { vi: 'Gửi CV để góp ý', en: 'Request Review' }
+        },
+        {
+            category: 'mentor',
+            icon: 'fas fa-code-branch',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Available' },
+            title: { vi: 'Review & Góp ý Đồ án Môn học', en: 'Coursework Project Review & Debug' },
+            desc: {
+                vi: 'Kiểm tra kiến trúc, rà soát lỗi logic/CSDL, hướng dẫn refactor code và gợi ý cách trả lời câu hỏi vấn đáp bảo vệ đồ án.',
+                en: 'Architecture & database review, debugging walkthroughs, code cleanup tips, and viva Q&A preparation.'
+            },
+            tags: ['Review Code', 'Debug', 'Chuẩn bị bảo vệ'],
+            price: { vi: '60k – 120k / lượt', en: '60k – 120k VND / review' },
+            serviceValue: 'Review & Góp ý Đồ án Môn học',
+            primaryBtn: { vi: 'Đặt lịch review', en: 'Book Review' }
+        },
+
+        /* --- NHÓM 3: LẬP TRÌNH & WEB --- */
+        {
+            category: 'dev',
+            icon: 'fas fa-paint-brush',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Available' },
+            title: { vi: 'Thiết kế Website Portfolio / CV Online / Landing Page', en: 'Portfolio, Online CV & Landing Page Design' },
+            desc: {
+                vi: 'Thiết kế website cá nhân, CV online và landing page hiện đại, chuẩn responsive đa thiết bị và hỗ trợ deploy miễn phí lên Vercel.',
+                en: 'Modern responsive personal portfolios, online CVs, and landing pages with free Vercel deployment setup.'
+            },
+            tags: ['Portfolio / CV', 'Landing Page', 'Responsive', 'Deploy Vercel'],
+            price: { vi: '400k – 1,2 triệu', en: '400k – 1.2M VND' },
+            serviceValue: 'Thiết kế Website Portfolio / Landing Page',
+            primaryBtn: { vi: 'Đặt thiết kế', en: 'Start Project' },
+            secondaryBtn: { vi: 'Tư vấn gói phù hợp', en: 'Consult' }
+        },
+        {
+            category: 'dev',
+            icon: 'fas fa-cogs',
+            status: 'quote',
+            statusLabel: { vi: 'Liên hệ báo giá', en: 'Custom Quote' },
+            title: { vi: 'Xây dựng Tool Tự động hóa, Web App nhỏ & Desktop Tool', en: 'Automation Tools, Mini Web & Desktop Apps' },
+            desc: {
+                vi: 'Phát triển công cụ xử lý dữ liệu/Excel, web tiện ích theo yêu cầu hoặc phần mềm quản lý nhỏ bằng Python, JavaScript và .NET WPF.',
+                en: 'Custom data/Excel automation scripts, utility web apps, or lightweight desktop tools built in Python, JS, or .NET.'
+            },
+            tags: ['Automation', 'Web App', '.NET / Python'],
+            price: { vi: 'Liên hệ báo giá', en: 'Contact for Quote' },
+            serviceValue: 'Xây dựng Tool Tự động hóa / Web App / Desktop Tool',
+            primaryBtn: { vi: 'Trao đổi yêu cầu', en: 'Discuss Scope' }
+        },
+        {
+            category: 'dev',
+            icon: 'fas fa-brain',
+            status: 'paused',
+            statusLabel: { vi: 'Tạm khóa', en: 'Paused' },
+            title: { vi: 'Hỗ trợ Tích hợp & Huấn luyện Mô hình AI / ML', en: 'AI / ML Model Training & Integration' },
+            desc: {
+                vi: 'Hỗ trợ tiền xử lý dữ liệu, huấn luyện và đánh giá các mô hình Computer Vision, Speech-to-Text, RAG hoặc tích hợp demo AI.',
+                en: 'Data preprocessing, training & evaluation for Computer Vision, STT, RAG pipelines, and lightweight AI demos.'
+            },
+            tags: ['PyTorch', 'ONNX', 'Computer Vision', 'RAG / STT'],
+            price: { vi: 'Liên hệ báo giá', en: 'Contact for Quote' },
+            serviceValue: 'Hỗ trợ Tích hợp & Huấn luyện AI (Tạm khóa)',
+            primaryBtn: { vi: 'Nhận thông báo khi mở', en: 'Notify When Open' }
+        },
+
+        /* --- NHÓM 4: CALISTHENICS --- */
+        {
+            category: 'fitness',
             icon: 'fas fa-dumbbell',
             status: 'active',
             statusLabel: { vi: 'Đang nhận', en: 'Active' },
-            title: { vi: 'PT Calisthenics & Thể Thao', en: 'Calisthenics Personal Training' },
+            title: { vi: 'PT Calisthenics 1-1 Trực tiếp', en: '1-on-1 In-Person Calisthenics PT' },
             desc: {
-                vi: 'Hướng dẫn tập Calisthenics bài bản từ nền tảng đến skill, lên giáo án cá nhân hóa kết hợp dinh dưỡng và xây kỷ luật tập luyện.',
-                en: 'Structured Calisthenics coaching from fundamentals to freestyle skills, with tailored workout plans and nutrition guidance.'
+                vi: 'Hướng dẫn tập Calisthenics bài bản từ nền tảng đến skill tĩnh/động, chỉnh form trực tiếp và xây kỷ luật tập luyện an toàn.',
+                en: 'Hands-on Calisthenics coaching from fundamentals to static/dynamic skills with live form correction.'
             },
-            tags: ['Calisthenics', 'Kỹ thuật chuẩn', 'Giáo án riêng', 'Dinh dưỡng'],
+            tags: ['Calisthenics 1-1', 'Kỹ thuật chuẩn', 'Giáo án riêng'],
             price: { vi: '100k / buổi', en: '100k VND / session' },
-            serviceValue: 'PT Calisthenics & Thể Thao',
+            serviceValue: 'PT Calisthenics 1-1 Trực tiếp',
             primaryBtn: { vi: 'Đăng ký tập', en: 'Start Training' },
             secondaryBtn: { vi: 'Tư vấn lộ trình', en: 'Plan Consult' }
         },
         {
-            icon: 'fas fa-video',
-            status: 'quote',
-            statusLabel: { vi: 'Báo giá theo job', en: 'Custom Quote' },
-            title: { vi: 'Editor Video & Thiết Kế Banner', en: 'Video Editing & Banner Design' },
+            category: 'fitness',
+            icon: 'fas fa-mobile-alt',
+            status: 'active',
+            statusLabel: { vi: 'Đang nhận', en: 'Active' },
+            title: { vi: 'Coaching Calisthenics Online', en: 'Online Calisthenics Coaching' },
             desc: {
-                vi: 'Dựng video TikTok, YouTube nhịp độ cuốn hút và thiết kế banner, poster truyền thông cho kênh cá nhân hoặc sự kiện.',
-                en: 'Short-form & YouTube video editing plus promotional banners and posters tailored for social media channels.'
+                vi: 'Thiết kế lộ trình tập tại nhà/công viên cá nhân hóa, theo dõi tiến độ & chấm form qua video hằng tuần kèm tư vấn dinh dưỡng cơ bản.',
+                en: 'Personalized home/park training program with weekly video form checks and foundational nutrition guidance.'
             },
-            tags: ['TikTok / YouTube', 'Photoshop', 'CapCut', 'Poster / Banner'],
-            price: { vi: 'Liên hệ báo giá', en: 'Contact for Quote' },
-            serviceValue: 'Editor Video & Thiết Kế Banner',
-            primaryBtn: { vi: 'Nhận báo giá', en: 'Request Quote' }
+            tags: ['Lộ trình tháng', 'Chỉnh form qua video', 'Dinh dưỡng'],
+            price: { vi: '350k / tháng', en: '350k VND / month' },
+            serviceValue: 'Coaching Calisthenics Online',
+            primaryBtn: { vi: 'Đăng ký gói tháng', en: 'Join Monthly' }
         },
+
+        /* --- NHÓM 5: MEDIA & MÁY TÍNH --- */
         {
-            icon: 'fas fa-laptop-medical',
+            category: 'media_pc',
+            icon: 'fas fa-laptop-code',
             status: 'quote',
             statusLabel: { vi: 'Hỗ trợ nhanh', en: 'On Demand' },
-            title: { vi: 'Sửa Chữa & Tối Ưu Laptop/PC', en: 'PC & Laptop Diagnostics & Tuning' },
+            title: { vi: 'Phần mềm Laptop/PC: Dò lỗi, Cài Win & Tối ưu', en: 'PC Software: Troubleshooting, OS & Tuning' },
             desc: {
-                vi: 'Chẩn đoán lỗi phần mềm/phần cứng, cài Windows & driver chuẩn sạch, vệ sinh máy và tư vấn nâng cấp RAM/SSD tiết kiệm.',
-                en: 'Hardware/software troubleshooting, clean OS & driver installation, thermal maintenance, and cost-effective upgrade advice.'
+                vi: 'Chẩn đoán và xử lý lỗi phần mềm, cài đặt Windows & driver chuẩn sạch, diệt virus, cài môi trường lập trình và tối ưu hiệu năng.',
+                en: 'Software diagnostics, clean Windows & driver installation, malware cleanup, dev-env setup, and performance tuning.'
             },
-            tags: ['Cài Win / Driver', 'Vệ sinh máy', 'Tối ưu hiệu năng', 'Nâng cấp'],
-            price: { vi: 'Liên hệ báo giá', en: 'Contact for Quote' },
-            serviceValue: 'Sửa Chữa Máy Tính & Laptop',
+            tags: ['Cài Win / Driver', 'Dò lỗi phần mềm', 'Tối ưu máy'],
+            price: { vi: '50k – 120k / máy', en: '50k – 120k VND / device' },
+            serviceValue: 'Phần mềm Laptop/PC (Dò lỗi, Cài Win, Tối ưu)',
             primaryBtn: { vi: 'Liên hệ hỗ trợ', en: 'Get Support' }
         },
         {
-            icon: 'fas fa-paint-brush',
-            status: 'paused',
-            statusLabel: { vi: 'Tạm dừng nhận', en: 'Paused' },
-            title: { vi: 'Thiết Kế Website Portfolio / Landing', en: 'Portfolio & Landing Page Design' },
+            category: 'media_pc',
+            icon: 'fas fa-screwdriver-wrench',
+            status: 'quote',
+            statusLabel: { vi: 'Liên hệ báo giá', en: 'Custom Quote' },
+            title: { vi: 'Phần cứng PC/Laptop: Tháo lắp, Vệ sinh & Build PC', en: 'PC Hardware: Assembly, Cleaning & Build Consult' },
             desc: {
-                vi: 'Thiết kế website cá nhân, CV online và landing page hiện đại, tối ưu hiển thị đa thiết bị và triển khai mượt mà.',
-                en: 'Modern responsive personal portfolios and landing pages with clean UX/UI and fast static deployment.'
+                vi: 'Vệ sinh phần cứng, tra keo tản nhiệt, tháo lắp nâng cấp RAM/SSD và tư vấn chọn linh kiện, lắp ráp PC tối ưu đúng ngân sách.',
+                en: 'Hardware cleaning, thermal repasting, RAM/SSD upgrades, and budget-optimized custom PC build consultation & assembly.'
             },
-            tags: ['Portfolio / CV', 'Landing Page', 'Responsive', 'SEO Basic'],
-            price: { vi: '1,5 – 3 triệu', en: '1.5M – 3M VND' },
-            serviceValue: 'Thiết Kế Website (Nhận thông báo)',
-            primaryBtn: { vi: 'Nhận thông báo khi mở', en: 'Notify Me' }
+            tags: ['Vệ sinh / Tra keo', 'Nâng cấp RAM/SSD', 'Tư vấn Build PC'],
+            price: { vi: 'Liên hệ báo giá', en: 'Contact for Quote' },
+            serviceValue: 'Phần cứng PC/Laptop (Tháo lắp, Vệ sinh, Build PC)',
+            primaryBtn: { vi: 'Tư vấn & báo giá', en: 'Request Quote' }
+        },
+        {
+            category: 'media_pc',
+            icon: 'fas fa-film',
+            status: 'quote',
+            statusLabel: { vi: 'Liên hệ báo giá', en: 'Custom Quote' },
+            title: { vi: 'Edit Video Ngắn & Dài · Nội dung Truyền thông', en: 'Short & Long-Form Video Editing · Media' },
+            desc: {
+                vi: 'Dựng video TikTok/Reels/Shorts, video YouTube dài, recap sự kiện và hỗ trợ sản xuất nội dung truyền thông cho kênh cá nhân hoặc CLB.',
+                en: 'Short-form (TikTok/Reels/Shorts) and long-form YouTube editing, event recaps, and social media content production.'
+            },
+            tags: ['Video ngắn & dài', 'TikTok / YouTube', 'Truyền thông'],
+            price: { vi: 'Liên hệ báo giá', en: 'Contact for Quote' },
+            serviceValue: 'Edit Video Ngắn & Dài / Truyền thông',
+            primaryBtn: { vi: 'Nhận báo giá', en: 'Request Quote' }
+        },
+        {
+            category: 'media_pc',
+            icon: 'fas fa-palette',
+            status: 'quote',
+            statusLabel: { vi: 'Liên hệ báo giá', en: 'Custom Quote' },
+            title: { vi: 'Thiết kế Banner, Poster & Ấn phẩm Theo yêu cầu', en: 'Custom Banner, Poster & Graphic Design' },
+            desc: {
+                vi: 'Thiết kế banner quảng cáo, poster sự kiện, thumbnail YouTube và ấn phẩm truyền thông mạng xã hội đúng nhận diện thương hiệu.',
+                en: 'Custom promotional banners, event posters, YouTube thumbnails, and branded social media visuals.'
+            },
+            tags: ['Banner QC', 'Poster sự kiện', 'Thumbnail', 'Photoshop'],
+            price: { vi: 'Liên hệ báo giá', en: 'Contact for Quote' },
+            serviceValue: 'Thiết kế Banner, Poster theo yêu cầu',
+            primaryBtn: { vi: 'Nhận báo giá', en: 'Request Quote' }
         }
     ]
 };
